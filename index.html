@@ -183,20 +183,28 @@ function practice(list, name) {
       <span class="pill">${esc(topicName(q.t))}</span><span class="pill">č. ${q.n}</span>
       <div class="q">${esc(q.q)}</div>${q.i ? `<img src="${IMG[q.i]}" alt="" style="max-width:100%;border-radius:10px;background:#fff;margin-bottom:12px">` : ''}
       ${q.o.map((o, k) => `<button class="opt" data-k="${k}"><span class="l">${'abc'[k]})</span><span>${esc(o)}</span></button>`).join('')}
-      <div class="nav"><button id="skip">Přeskočit</button><button class="primary" id="next" hidden>Další ›</button></div><div id="ex"></div>
-      <p class="note">Správně ${right} z ${done} · <label><input type="checkbox" id="keep" ${store.keep ? 'checked' : ''}> vysvětlení i u správné odpovědi</label></p>`;
+      <div class="nav"><button id="skip">Přeskočit</button><button class="primary" id="conf" disabled>Potvrdit</button><button class="primary" id="next" hidden>Další ›</button></div><div id="ex"></div>
+      <p class="note"><span id="cnt">Správně ${right} z ${done}</span> · <label><input type="checkbox" id="keep" ${store.keep ? 'checked' : ''}> vysvětlení i u správné odpovědi</label></p>`;
     $('#keep').onchange = e => { store.keep = e.target.checked; save(); };
     const opts = app.querySelectorAll('.opt');
+    let sel = null;
     opts.forEach(b => b.onclick = () => {
-      const k = +b.dataset.k, ok = k === q.a;
-      opts.forEach(x => x.disabled = true);
+      sel = +b.dataset.k;
+      opts.forEach(x => x.classList.toggle('sel', x === b));
+      $('#conf').disabled = false;
+    });
+    $('#conf').onclick = () => {
+      if (sel === null) return;
+      const b = opts[sel], ok = sel === q.a;
+      opts.forEach(x => { x.disabled = true; x.classList.remove('sel'); });
       opts[q.a].classList.add('ok');
       if (!ok) b.classList.add('bad');
       record(q, ok); done++; if (ok) right++;
-      $('#skip').hidden = true; $('#next').hidden = false;
-      if (ok && !$('#keep').checked) setTimeout(() => { if (list[i] === q) { i++; show(); } }, 650);
-      else $('#ex').innerHTML = expl(q);
-    });
+      $('#skip').hidden = true; $('#conf').hidden = true; $('#next').hidden = false;
+      $('#ex').innerHTML = `<div class="card" style="margin-top:12px;font-weight:700"><span class="${ok ? 'pass' : 'fail'}">${ok ? '✓ Správně' : '✗ Špatně – správně je ' + 'abc'[q.a] + ')'}</span></div>` + ((!ok || $('#keep').checked) ? expl(q) : '');
+      $('#cnt').textContent = `Správně ${right} z ${done}`;
+      $('#next').focus();
+    };
     $('#skip').onclick = () => { i++; show(); };
     $('#next').onclick = () => { i++; show(); };
   };
@@ -239,7 +247,7 @@ function startExam() {
       <div class="nav"><button id="fin2">Odevzdat test (${ans.filter(a => a !== null).length}/${qs.length})</button></div>`;
     app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
       ans[i] = +b.dataset.k;
-      if (i < qs.length - 1) setTimeout(() => { i++; show(); }, 180); else show();
+      show();
     });
     app.querySelectorAll('[data-g]').forEach(b => b.onclick = () => { i = +b.dataset.g; show(); });
     if ($('#prev')) $('#prev').onclick = () => { i--; show(); };
