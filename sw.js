@@ -1,5 +1,5 @@
 // Offline: vše se bere z paměti zařízení, nová verze se stahuje na pozadí.
-const C = 'zbrojak-6e78a61c03';
+const C = 'zbrojak-c99962f3b4';
 const FILES = ['./', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(C).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting())));

@@ -801,7 +801,7 @@
   {
    "id": 58,
    "t": 1,
-   "q": "Každý je povinen neprodleně ohlásit Policii České republiky ztrátu nebo odcizení zbraně, jde- li o zbraň:",
+   "q": "Každý je povinen neprodleně ohlásit Policii České republiky ztrátu nebo odcizení zbraně, jde-li o zbraň:",
    "o": [
     "podléhající registraci nebo zbraň kategorie PO.",
     "podléhající registraci, zbraň kategorie PO nebo zbraň kategorie NO.",
@@ -1209,7 +1209,7 @@
    "t": 1,
    "q": "Zbrojní oprávnění lze mimo jiné vydat fyzické osobě, která dosáhla věku 15 let:",
    "o": [
-    "pokud jde o obecné zbrojní oprávnění a žadatel je členem spolku, který se zabývá sportovně- střeleckou činností, nebo je členem ozbrojené skupiny podle zákona o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek nebo bezpečnost České republiky.",
+    "pokud jde o obecné zbrojní oprávnění a žadatel je členem spolku, který se zabývá sportovně-střeleckou činností, nebo je členem ozbrojené skupiny podle zákona o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek nebo bezpečnost České republiky.",
     "pokud jde o obecné nebo rozšířené zbrojní oprávnění a je žákem střední školy v bezpečnostně-právní oblasti, přičemž je vyžadován písemný souhlas pouze jejího zákonného zástupce, opatrovníka nebo poručníka.",
     "pokud jde o obecné zbrojní oprávnění a žadatel je žákem střední školy v oboru zahrnujícím výuku myslivosti, přičemž je vyžadován písemný souhlas jejího zákonného zástupce, opatrovníka nebo poručníka a příslušné střední školy."
    ],
@@ -1375,7 +1375,7 @@
   {
    "id": 99,
    "t": 1,
-   "q": "V případě osob, u kterých se v minulosti projevily určité závažné zdravotní nebo psycho- sociální okolnosti, pro které jim bylo uloženo ochranné léčení nebo zabezpečovací detence, bylo u nich zastaveno trestního stíhání nebo řízení o odpovědnosti za přestupek pro nepříčetnost anebo které byly bez svého souhlasu hospitalizovány z důvodu, že bezprostředně a závažným způsobem ohrožovaly sebe nebo své okolí a jevily známky duševní poruchy:",
+   "q": "V případě osob, u kterých se v minulosti projevily určité závažné zdravotní nebo psycho-sociální okolnosti, pro které jim bylo uloženo ochranné léčení nebo zabezpečovací detence, bylo u nich zastaveno trestního stíhání nebo řízení o odpovědnosti za přestupek pro nepříčetnost anebo které byly bez svého souhlasu hospitalizovány z důvodu, že bezprostředně a závažným způsobem ohrožovaly sebe nebo své okolí a jevily známky duševní poruchy:",
    "o": [
     "je jejich zdravotní způsobilost navždy vyloučena.",
     "lze zdravotní způsobilost prokázat předložením lékařského posudku a současně též znaleckého posudku z oboru zdravotnictví a odvětví odpovídajícího důvodům, které k uložení příslušných mimořádných opatření vedly.",
@@ -1475,7 +1475,7 @@
    "t": 1,
    "q": "Kdo spáchal úmyslný trestný čin anebo trestný čin spáchaný z nedbalosti v souvislosti s nakládáním se zbraní, střelivem, municí nebo výbušninou:",
    "o": [
-    "se podle zákona o zbraních a střelivu nepovažuje za spolehlivého, neuběhla-li alespoň doba 10 let od vykonání trestu, jeho promlčení nebo prominutí nebo uplynutí zkušební doby, bylo- li rozhodnuto, že se podmíněně odsouzený osvědčil, nebo má-li se za to, že se osvědčil.",
+    "se podle zákona o zbraních a střelivu nepovažuje za spolehlivého, neuběhla-li alespoň doba 10 let od vykonání trestu, jeho promlčení nebo prominutí nebo uplynutí zkušební doby, bylo-li rozhodnuto, že se podmíněně odsouzený osvědčil, nebo má-li se za to, že se osvědčil.",
     "se nepovažuje za způsobilého k nakládání se zbraněmi nebo střelivem, na které se zákon o zbraních a střelivu vztahuje, a to až doby nabytí právní moci usnesení policejního orgánu o tom, že se taková osoba občansky osvědčila a lze ji považovat za podmíněně spolehlivou.",
     "se podle zákona o zbraních a střelivu nepovažuje za bezúhonného, neuběhla-li zákonem stanovená doba od vykonání trestu, jeho promlčení nebo prominutí nebo uplynutí zkušební doby, bylo-li rozhodnuto, že se podmíněně odsouzený osvědčil, nebo má-li se za to, že se osvědčil."
    ],
@@ -2946,8 +2946,8 @@
    "q": "Výjimka kategorie R1 nebo R2 a povolení kategorie R3:",
    "o": [
     "musí být vydáno individuálně pro každou zbraň kategorie R1, R2 nebo R3, se kterou držitel zbrojního oprávnění nebo zbrojní licence skupiny ZL2 nebo ZL3 v souladu se zákonem o zbraních a střelivu nakládá.",
-    "opravňuje svého držitele k nabyti, držení nebo nošení nejvýše 2 zbraní na každou samostatnou výjimku nebo povolení, pokud výjimka nebo povolení nejsou vydány krajským ředitelstvím policie jako hromadné.",
-    "opravňuje svého držitele k nabyti, držení nebo nošení nejvýše 2 zbraní na každou samostatnou výjimku nebo povolení, pokud výjimka nebo povolení nejsou vydány krajským ředitelstvím policie jako hromadné."
+    "opravňuje svého držitele k nabytí, držení nebo nošení nejvýše 2 zbraní na každou samostatnou výjimku nebo povolení, pokud výjimka nebo povolení nejsou vydány krajským ředitelstvím policie jako hromadné.",
+    "opravňuje svého držitele k nabytí, držení nebo nošení nejvýše 2 zbraní na každou samostatnou výjimku nebo povolení, pokud výjimka nebo povolení nejsou vydány krajským ředitelstvím policie jako hromadné."
    ],
    "a": 0,
    "e": "Výjimka (R1, R2) i povolení (R3) se vydávají individuálně, tedy vždy na konkrétní zbraň, se kterou držitel zbrojního oprávnění nebo zbrojní licence ZL2/ZL3 nakládá. Zákon nestanoví žádný číselný limit „nejvýše 2 zbraně na výjimku“ ani institut „hromadné výjimky“ vydávané krajským ředitelstvím. Odpovědi B a C jsou navíc totožné, což samo o sobě signalizuje, že jde o distraktory.",
@@ -2961,7 +2961,7 @@
    "o": [
     "na dobu, po kterou jejich držitel v rozporu se zákonem nedovoleně opustil území České republiky.",
     "po dobu, po kterou je jejich držiteli pozastaveno zbrojní oprávnění nebo zbrojní licence.",
-    "dnem nabyti právní moci rozhodnuti o odněti zbrojního oprávnění nebo zbrojní licence."
+    "dnem nabytí právní moci rozhodnutí o odnětí zbrojního oprávnění nebo zbrojní licence."
    ],
    "a": 1,
    "e": "Výjimka nebo povolení jsou vázány na zbrojní oprávnění nebo licenci svého držitele. Pokud je oprávnění nebo licence pozastavena, je po stejnou dobu pozastavena i výjimka nebo povolení. Odpověď A popisuje neexistující důvod (nedovolené opuštění území). Odpověď C popisuje okamžik zániku (právní moc rozhodnutí o odnětí oprávnění), nikoli pozastavení.",
@@ -2975,7 +2975,7 @@
    "o": [
     "nastává, pokud je jejich držiteli pozastaveno zbrojní oprávnění nebo zbrojní licence.",
     "je možné pouze na návrh Ministerstva vnitra.",
-    "zákon o zbraních a střelivu nepřipoušti."
+    "zákon o zbraních a střelivu nepřipouští."
    ],
    "a": 0,
    "e": "Pozastavení výjimky nebo povolení nastává přímo ze zákona v okamžiku, kdy je držiteli pozastaveno zbrojní oprávnění nebo zbrojní licence. Nejde o samostatné rozhodnutí na něčí návrh, proto je B chybně (Ministerstvo vnitra v tom nemá roli). Odpověď C je nepravdivá, zákon pozastavení výslovně upravuje.",
@@ -3030,8 +3030,8 @@
    "q": "Výjimka kategorie R1, S1, R2 nebo S2 anebo povolení kategorie R3 zaniká dnem:",
    "o": [
     "zániku zbrojního oprávnění nebo zbrojní licence držitele výjimky nebo povolení nebo nabytí právní moci rozhodnutí o odnětí takové výjimky nebo povolení.",
-    "uplynuti 12 měsíců ode dne vydání výjimky nebo povolení.",
-    "zániku zbrojního oprávnění nebo zbrojní licence držitele výjimky nebo povolení anebo uplynutim 12 měsíců ode dne vydání výjimky nebo povolení."
+    "uplynutí 12 měsíců ode dne vydání výjimky nebo povolení.",
+    "zániku zbrojního oprávnění nebo zbrojní licence držitele výjimky nebo povolení anebo uplynutím 12 měsíců ode dne vydání výjimky nebo povolení."
    ],
    "a": 0,
    "e": "Výjimka nebo povolení zanikají buď spolu se zbrojním oprávněním nebo licencí svého držitele, nebo dnem právní moci rozhodnutí o jejich odnětí. Výjimka ani povolení nejsou časově omezeny na 12 měsíců, proto jsou odpovědi B a C chybné. Platnost se odvíjí od platnosti zbrojního oprávnění nebo licence.",
@@ -3045,7 +3045,7 @@
    "o": [
     "výjimka nebo povolení přechází na oprávněného dědice jejich držitele.",
     "výjimka nebo povolení zaniká, protože rovněž zaniklo zbrojní oprávnění.",
-    "krajské ředitelství policie zahájí řízení o odněti výjimky nebo povolení."
+    "krajské ředitelství policie zahájí řízení o odnětí výjimky nebo povolení."
    ],
    "a": 1,
    "e": "Smrtí držitele nebo prohlášením za mrtvého zaniká jeho zbrojní oprávnění a s ním automaticky zaniká i výjimka nebo povolení, která jsou na oprávnění vázána. Výjimka ani povolení nejsou majetkem a nedědí se (A). Řízení o odnětí (C) nemá smysl, protože již není co odnímat.",
@@ -3213,7 +3213,7 @@
    "o": [
     "na soukromém pozemku.",
     "na místě, kde je zajištěno, že nebude ohrožen život, zdraví, majetek nebo veřejný pořádek.",
-    "na pozemku, který se z hlediska svého využiti považuje za sportoviště nebo za ostatní plochu."
+    "na pozemku, který se z hlediska svého využití považuje za sportoviště nebo za ostatní plochu."
    ],
    "a": 1,
    "e": "U zbraní s nízkou úsťovou energií (do 50 J), signálních zbraní a jiné než ostré střelby (např. nábojky, cvičná střelba bez střely) zákon nevyžaduje střelnici, ale pouze místo, kde je zajištěno, že nebude ohrožen život, zdraví, majetek ani veřejný pořádek. Soukromý pozemek (A) ani sportoviště (C) nejsou samy o sobě dostatečné, rozhoduje bezpečnost, nikoli vlastnictví nebo druh pozemku.",
@@ -3226,8 +3226,8 @@
    "q": "Střelba ze zbraně, u které není úsťová energie střely vyšší než 50 J, nebo ze signální zbraně nebo jiná, než ostrá střelba je možná mimo jiné i na místě:",
    "o": [
     "kde je zajištěno, že nebude ohrožen život, zdraví, majetek nebo veřejný pořádek.",
-    "které v rozhodnuti určilo krajské ředitelství policie.",
-    "s nímž vyslovil souhlas obecní úřad obce s rozšířenou působnosti, na jejímž území se místo nachází."
+    "které v rozhodnutí určilo krajské ředitelství policie.",
+    "s nímž vyslovil souhlas obecní úřad obce s rozšířenou působností, na jejímž území se místo nachází."
    ],
    "a": 0,
    "e": "Pro slabé zbraně do 50 J, signální zbraně a neostrou střelbu platí obecné pravidlo bezpečného místa, kde nebude ohrožen život, zdraví, majetek ani veřejný pořádek. Zákon pro to nevyžaduje rozhodnutí krajského ředitelství policie (B) ani souhlas obecního úřadu (C), jde o odpovědnost střelce za bezpečnost.",
@@ -3239,7 +3239,7 @@
    "t": 1,
    "q": "Na místě, kde je zajištěno, že nebude ohrožen život, zdraví, majetek nebo veřejný pořádek, je osoba nakládající se zbraní oprávněna střílet:",
    "o": [
-    "ze zbraně, u které není úsťová energie střely vyšší než 50 J, nebo ze signální zbraně nebo jde- li o jinou než ostrou střelbu.",
+    "ze zbraně, u které není úsťová energie střely vyšší než 50 J, nebo ze signální zbraně nebo jde-li o jinou než ostrou střelbu.",
     "ze zbraně s nasazeným tlumičem hluku výstřelu.",
     "poplašné nebo signalizační zbraně, u které je úsťová energie střely vyšší než 2 kJ, ale nižší než 20 kJ, nebo z plynové zbraně."
    ],
@@ -3283,7 +3283,7 @@
    "o": [
     "lze ke střelbě používat pouze střelivo; munici lze střílet výhradně na střelnici pro munici, jejíž provoz byl povolen podle zákona o munici.",
     "lze střílet munici se střelou bez obsahu aktivních muničních náplní, pokud je její kinetická energie srovnatelná se střelivem, jehož použití je na střelnici povoleno.",
-    "lze střílet munici se střelou s obsahem množství výbušniny, které je ekvivalentem nejvýše 50 g trinitrotoluenu, pokud použiti takové munice provozní řád střelnice povolené podle zákona o zbraních a střelivu připoušti a pokud je střelnice vybavena dopadištěm v minimální vzdálenosti 50 m od nejbližší palebné čáry."
+    "lze střílet munici se střelou s obsahem množství výbušniny, které je ekvivalentem nejvýše 50 g trinitrotoluenu, pokud použití takové munice provozní řád střelnice povolené podle zákona o zbraních a střelivu připouští a pokud je střelnice vybavena dopadištěm v minimální vzdálenosti 50 m od nejbližší palebné čáry."
    ],
    "a": 1,
    "e": "Na střelnici povolené podle zákona o zbraních lze vedle střeliva střílet i munici, ale jen takovou, jejíž střela neobsahuje aktivní muniční náplně (výbušniny, pyrotechnické slože) a jejíž kinetická energie je srovnatelná s povoleným střelivem. Odpověď A je příliš absolutní. Odpověď C povoluje munici s výbušninou, což na střelnici podle zákona o zbraních nelze, limit 50 g TNT a 50 m jsou vymyšlené.",
@@ -3589,7 +3589,7 @@
    "t": 1,
    "q": "Řídícím střelby je podle zákona o zbraních a střelivu:",
    "o": [
-    "držitel zbrojního oprávnění, kterého určí v souladu se zákonem o zbraních a střelivu krajské ředitelství policie a který policii poskytuje součinnost při kontrole nad činnosti provozovatele střelnice a prováděním střelby osobami přítomnými na střelnici.",
+    "držitel zbrojního oprávnění, kterého určí v souladu se zákonem o zbraních a střelivu krajské ředitelství policie a který policii poskytuje součinnost při kontrole nad činností provozovatele střelnice a prováděním střelby osobami přítomnými na střelnici.",
     "držitel zbrojního oprávnění, který je správcem střelnice.",
     "zletilý držitel zbrojního oprávnění, kterého určí v souladu s provozním řádem střelnice správce střelnice a který správci střelnice poskytuje součinnost při dohledu nad dodržováním provozního řádu střelnice a při zajišťování bezpečného nakládání se zbraněmi a střelivem na střelnici."
    ],
@@ -3645,7 +3645,7 @@
    "t": 1,
    "q": "Není-li o určení řídícího střelby vyhotoven písemná záznam, je jeho určení:",
    "o": [
-    "platné, pokud s tim řídící střelby souhlasí.",
+    "platné, pokud s tím řídící střelby souhlasí.",
     "neplatné, pokud se neplatnosti řídící střelby dovolá.",
     "neplatné."
    ],
@@ -3674,7 +3674,7 @@
    "q": "Krajské ředitelství policie může z důvodu ochrany vnitřního pořádku nebo bezpečnosti povolení provozovat střelnici pozastavit mimo jiné na dobu, po kterou:",
    "o": [
     "je ohrožován život, zdraví nebo majetek jiné osoby z důvodu rozporu skutečného technického stavu střelnice s jejím provozním řádem nebo s technicko-organizačními požadavky, které stanoví příloha č. 3 k tomuto zákonu.",
-    "lze očekávat nižší vytiženost střelnice s ohledem na roční období nebo denní dobu, a to i pokud s tim provozovatel střelnice nevysloví souhlas.",
+    "lze očekávat nižší vytíženost střelnice s ohledem na roční období nebo denní dobu, a to i pokud s tím provozovatel střelnice nevysloví souhlas.",
     "není určen žádný řídící střelby."
    ],
    "a": 0,
@@ -3702,7 +3702,7 @@
    "q": "Krajské ředitelství policie povolení provozovat střelnici odejme, jestliže provozovatel střelnice:",
    "o": [
     "opakovaně neprokázal svou občanskou zachovalost a krajské ředitelství policie místním šetřením v místě, kde je střelnice provozována, prokáže závažné nedostatky v osobní pověsti, které požívá provozovatel střelnice nebo osoby střelnici pravidelně navštěvující.",
-    "ani v přiměřené dodatečné lhůtě podle správního řádu neodstranil nedostatky žádosti o povolení provozovat střelnici nebo došlo k odněti práva provozovat střelnici jako zapsanou zkouškovou střelnici.",
+    "ani v přiměřené dodatečné lhůtě podle správního řádu neodstranil nedostatky žádosti o povolení provozovat střelnici nebo došlo k odnětí práva provozovat střelnici jako zapsanou zkouškovou střelnici.",
     "ani v přiměřené dodatečné lhůtě, kterou stanoví krajské ředitelství policie a která nesmí být kratší než 60 dnů, neodstraní nedostatky, které vedly k pozastavení povolení provozovat střelnici."
    ],
    "a": 2,
@@ -3729,7 +3729,7 @@
    "t": 1,
    "q": "Povolení provozovat střelnici nezaniká dnem:",
    "o": [
-    "nabyti právní moci rozhodnuti o jeho odněti.",
+    "nabytí právní moci rozhodnutí o jeho odnětí.",
     "smrti správce střelnice.",
     "následujícím po dni, ve kterém se jej provozovatel střelnice vzdal."
    ],
@@ -3771,9 +3771,9 @@
    "t": 1,
    "q": "Držitel zbrojního oprávnění nebo držitel zbrojní licence skupiny ZL2 je povinen ohlásit:",
    "o": [
-    "nabiti zbraně podléhající registraci, a to do 10 pracovních dnů ode dne, kdy byla zraň nabita.",
+    "nabití zbraně podléhající registraci, a to do 10 pracovních dnů ode dne, kdy byla zraň nabita.",
     "nabytí zbraně podléhající registraci, a to do 10 pracovních dnů ode dne, kdy s takovou zbraní začal nakládat, krajskému ředitelství policie a předložit mu tuto zbraň k prohlídce.",
-    "nabiti zbraně podléhající registraci, a to do 10 dnů ode dne, kdy s takovou zbraní začal nakládat, přičemž ale je povinen zbraň ve lhůtě 30 dnů ode dne provedení ohlášení opět vybít."
+    "nabití zbraně podléhající registraci, a to do 10 dnů ode dne, kdy s takovou zbraní začal nakládat, přičemž ale je povinen zbraň ve lhůtě 30 dnů ode dne provedení ohlášení opět vybít."
    ],
    "a": 1,
    "e": "Správně je ohlášení nabytí zbraně do 10 pracovních dnů ode dne, kdy držitel začal se zbraní nakládat, s předložením zbraně k prohlídce. Odpovědi A a C si hrají se slovy „nabití“ a „vybití“ (náboje ve zbrani), což je slovní hříčka, nikoli právní pojem; zákon mluví o nabytí vlastnictví. Lhůta „10 dnů“ bez upřesnění pracovních dnů je také nesprávná.",
@@ -3827,7 +3827,7 @@
    "t": 1,
    "q": "Krajské ředitelství policie rozhodne o odmítnutí provést registraci zbraně podléhající registraci, pokud:",
    "o": [
-    "její držitel věrohodně neprokáže právní titul nabyti takové zbraně do svého vlastnictví.",
+    "její držitel věrohodně neprokáže právní titul nabytí takové zbraně do svého vlastnictví.",
     "označení zbraně identifikačními údaji neodpovídá požadavkům zákona o zbraních a střelivu.",
     "jde o zbraň, s níž její držitel není oprávněn nakládat; v takovém případě krajské ředitelství policie zbraň zadrží."
    ],
@@ -3841,7 +3841,7 @@
    "t": 1,
    "q": "Pokud držitel zbraně ohlásí nabytí zbraně podléhající registraci, se kterou není oprávněn nakládat:",
    "o": [
-    "krajské ředitelství policie rozhodne o odmítnuti provést registraci zbraně a zbraň znehodnoti.",
+    "krajské ředitelství policie rozhodne o odmítnutí provést registraci zbraně a zbraň znehodnotí.",
     "krajské ředitelství policie rozhodne o odmítnutí provést registraci zbraně a zbraň zadrží.",
     "krajské ředitelství policie provede registraci zbraně a zbraň převezme dočasně do úschovy."
    ],
@@ -3884,8 +3884,8 @@
    "q": "Žádost, aby do centrálního registru zbraní byl ke zbrani podléhající registraci zapsán jeden nebo více vedlejších držitelů zbraně, podává:",
    "o": [
     "hlavní držitel zbraně.",
-    "hlavní držitel zbraně, pokud s tim Policejní prezidium předem vyslovilo souhlas.",
-    "hlavní držitel zbraně po uplynuti nejméně 60 dnů ode dne, kdy mu byla zbraň zaregistrována."
+    "hlavní držitel zbraně, pokud s tím Policejní prezidium předem vyslovilo souhlas.",
+    "hlavní držitel zbraně po uplynutí nejméně 60 dnů ode dne, kdy mu byla zbraň zaregistrována."
    ],
    "a": 0,
    "e": "Žádost o zápis jednoho nebo více vedlejších držitelů podává hlavní držitel zbraně. Předchozí souhlas Policejního prezidia (B) se nevyžaduje. Lhůta 60 dnů od registrace (C) je vymyšlená, žádost lze podat kdykoli.",
@@ -3897,7 +3897,7 @@
    "t": 1,
    "q": "Jako vedlejší držitel zbraně může být do centrálního registru zbraní zapsána osoba, která:",
    "o": [
-    "nabyla vlastnictví k této zbrani, ohlásila její nabyti krajskému ředitelství policie ve lhůtě 10 pracovních dnů ode dne jejího nabyti a předložila tuto zbraň k prohlídce jejího označení a technického stavu.",
+    "nabyla vlastnictví k této zbrani, ohlásila její nabytí krajskému ředitelství policie ve lhůtě 10 pracovních dnů ode dne jejího nabytí a předložila tuto zbraň k prohlídce jejího označení a technického stavu.",
     "je držitelem zapsané autorizace a podle zákona o zbraních a střelivu nebo jiného právního předpisu má povinnost své zapsání jako vedlejšího držitele zbraně strpět.",
     "je oprávněna v souladu se zákonem o zbraních a střelivu s danou zbraní nakládat a se svým zapsáním souhlasí."
    ],
@@ -3968,7 +3968,7 @@
    "q": "Ohlášení podléhá nabytí:",
    "o": [
     "historické zbraně.",
-    "krátké opakovací palné zbraně pro použiti střeliva se středovým zápalem.",
+    "krátké opakovací palné zbraně pro použití střeliva se středovým zápalem.",
     "signální zbraně pro použití signálních nábojů nejvýše ráže 16 mm."
    ],
    "a": 2,
@@ -4025,7 +4025,7 @@
    "o": [
     "krajské ředitelství policie zápis změny stavu zbraně do centrálního registru zbraní neprovede a zbraň zadrží.",
     "krajské ředitelství policie provede zápis změny stavu zbraně do centrálního registru zbraní a zbraň převezme dočasně do úschovy.",
-    "krajské ředitelství policie zápis změny stavu zbraně do centrálního registru zbraní neprovede a zbraň znehodnoti."
+    "krajské ředitelství policie zápis změny stavu zbraně do centrálního registru zbraní neprovede a zbraň znehodnotí."
    ],
    "a": 0,
    "e": "Pokud někdo ohlásí nabytí zbraně, se kterou není oprávněn nakládat, policie změnu stavu do centrálního registru zbraní nezapíše a zbraň zadrží, protože její držení by bylo protiprávní. Odpověď B je chybná, zápis se neprovede a dočasná úschova není postup, který zákon pro tento případ stanoví. Odpověď C je chybná, protože znehodnocení není automatickým následkem; o dalším naložení se zbraní se rozhoduje až následně.",
@@ -4051,8 +4051,8 @@
    "t": 1,
    "q": "Povinnost ohlásit převod zbraně podléhající registraci nebo zbraně kategorie PO do 10 pracovních dnů se netýká zbraně:",
    "o": [
-    "kterou nabyla k tomu oprávněná osoba, která tuto zbraň do 10 pracovních dnů ode dne, kdy s ní začala nakládat, v souladu s rozhodnutim Policejního prezidia dočasně přeshraničně přemísti mimo území České republiky.",
-    "kterou nabyla k tomu oprávněná osoba, která tuto zbraň do 10 kalendářních dnů ode dne, kdy s ní začala nakládat, přemísti po území České republiky.",
+    "kterou nabyla k tomu oprávněná osoba, která tuto zbraň do 10 pracovních dnů ode dne, kdy s ní začala nakládat, v souladu s rozhodnutím Policejního prezidia dočasně přeshraničně přemístí mimo území České republiky.",
+    "kterou nabyla k tomu oprávněná osoba, která tuto zbraň do 10 kalendářních dnů ode dne, kdy s ní začala nakládat, přemístí po území České republiky.",
     "kterou nabyla k tomu oprávněná osoba, která tuto zbraň do 10 pracovních dnů ode dne, kdy s ní začala nakládat, v souladu s jiným právním předpisem trvale přeshraničně přemístí mimo území České republiky."
    ],
    "a": 2,
@@ -4079,8 +4079,8 @@
    "t": 1,
    "q": "Držitel zbrojní licence skupiny ZL1 v případě nabytí nebo převodu zbraně:",
    "o": [
-    "je povinen ohlásit ve lhůtě 10 pracovních dnů nabyti nebo převod zbraně krajskému ředitelství policie.",
-    "je povinen ohlásit nabyti nebo převod vlastnictví zbraně Policejnímu prezidiu České republiky, a to ve lhůtě 5 pracovních dnů.",
+    "je povinen ohlásit ve lhůtě 10 pracovních dnů nabytí nebo převod zbraně krajskému ředitelství policie.",
+    "je povinen ohlásit nabytí nebo převod vlastnictví zbraně Policejnímu prezidiu České republiky, a to ve lhůtě 5 pracovních dnů.",
     "zapisuje tyto změny do evidence, kterou vede v centrálním registru zbraní."
    ],
    "a": 2,
@@ -4163,8 +4163,8 @@
    "t": 1,
    "q": "Držitel zbrojní licence vede evidenční soupis:",
    "o": [
-    "zbraní kategorie PO a součásti zbraně umožňujících samočinnou střelbu.",
-    "zbraní kategorie NO, součásti zbraně umožňujících střelbu a neregulovaných součásti zbraně, se kterými nakládá.",
+    "zbraní kategorie PO a součástí zbraně umožňujících samočinnou střelbu.",
+    "zbraní kategorie NO, součástí zbraně umožňujících střelbu a neregulovaných součástí zbraně, se kterými nakládá.",
     "palných zbraní kategorie NO, součástí zbraně umožňujících samočinnou střelbu a polotovarů hlavních částí zbraní podléhajících registraci, se kterými nakládá."
    ],
    "a": 2,
@@ -4178,7 +4178,7 @@
    "q": "Vyberte správné tvrzení.",
    "o": [
     "Držitel zbrojní licence musí zajistit, aby evidenční soupis obsahoval mimo jiné aktuální údaje identifikující každou palnou zbraň kategorie NO.",
-    "Držitel zbrojní licence musí zajistit, aby evidenční soupis obsahoval mimo jiné aktuální údaje o druhu a ověření regulovaných součásti zbraně.",
+    "Držitel zbrojní licence musí zajistit, aby evidenční soupis obsahoval mimo jiné aktuální údaje o druhu a ověření regulovaných součástí zbraně.",
     "Držitel zbrojní licence není povinen zajistit, aby údaje z evidenčního soupisu byly dostupné pro potřeby provedení kontroly."
    ],
    "a": 0,
@@ -4235,7 +4235,7 @@
    "o": [
     "do 10 pracovních dnů ode dne, ve kterém ke změně stavu evidované zbraně nebo střeliva došlo.",
     "nejpozději před předáním a bez zbytečného odkladu po převzetí zbraně nebo střeliva a v mimořádných odůvodněných případech pak nejdéle do 2 pracovních dnů ode dne, kdy byly zbraň nebo střelivo převzaty.",
-    "do 10 pracovních dnů ode dne předání zbraně nebo střeliva držiteli zbrojního oprávnění nebo převzeti zbraně nebo střeliva od držitele zbrojního oprávnění, a do 2 pracovních dnů ode dne, kdy byly zbraň nebo střelivo převzaty v ostatních případech."
+    "do 10 pracovních dnů ode dne předání zbraně nebo střeliva držiteli zbrojního oprávnění nebo převzetí zbraně nebo střeliva od držitele zbrojního oprávnění, a do 2 pracovních dnů ode dne, kdy byly zbraň nebo střelivo převzaty v ostatních případech."
    ],
    "a": 1,
    "e": "Držitel ZL1 zapisuje změnu stavu zbraně nebo střeliva průběžně: nejpozději před předáním a bez zbytečného odkladu po převzetí, pouze v mimořádných odůvodněných případech nejdéle do 2 pracovních dnů od převzetí. Smyslem je, aby registr odrážel aktuální stav skladu podnikatele. Odpovědi A a C přenášejí desetidenní lhůtu určenou držitelům zbrojního oprávnění na podnikatele, pro kterého platí režim přísnější.",
@@ -4249,7 +4249,7 @@
    "o": [
     "dočasné umožnění jiné osobě samostatně nakládat se zbraní nebo střelivem osoby, která je přenechává; ten, komu byly zbraň nebo střelivo přenechány, je nesmí sám přenechat jiné osobě.",
     "svěření zbraně držiteli zbrojního oprávnění nebo zbrojní licence skupiny ZL2 nebo ZL3.",
-    "časový úsek od okamžiku převodu zbraně jinému oprávněnému držiteli do okamžiku, kdy převodce i nabyvatel zbraně provedou ohlášení převodu a nabyti zbraně krajskému ředitelství policie."
+    "časový úsek od okamžiku převodu zbraně jinému oprávněnému držiteli do okamžiku, kdy převodce i nabyvatel zbraně provedou ohlášení převodu a nabytí zbraně krajskému ředitelství policie."
    ],
    "a": 0,
    "e": "Přenechání je dočasné umožnění jiné osobě samostatně nakládat se zbraní nebo střelivem; osoba, které byla zbraň přenechána, ji nesmí dále přenechat. Odpověď B zaměňuje přenechání se svěřením, což jsou dva odlišné instituty (svěření probíhá pod dohledem). Odpověď C popisuje smyšlený časový úsek mezi převodem a ohlášením, který zákon nezná.",
@@ -4361,7 +4361,7 @@
    "o": [
     "Zbraň kategorie PO nebo NO a střelivo pro takovou zbraň lze přenechat osobě, která je oprávněna s nimi nakládat, nebo svéprávné fyzické osobě starší 15 let.",
     "Držitel zbraně kategorie PO nebo NO nesmí takovou zbraň nebo střelivo pro takovou zbraň přenechat osobě, o které nezná údaje potřebné k určení její totožnosti.",
-    "Paintballovou a airsotiovou zbraň nebo jinou expanzní zbraň kategorie NO lze přenechat osobě, která dosáhla věku 10 let; s přenecháním takové zbraně této osobě musí udělit souhlas její zákonný zástupce, opatrovník nebo poručník."
+    "Paintballovou a airsoftovou zbraň nebo jinou expanzní zbraň kategorie NO lze přenechat osobě, která dosáhla věku 10 let; s přenecháním takové zbraně této osobě musí udělit souhlas její zákonný zástupce, opatrovník nebo poručník."
    ],
    "a": 1,
    "e": "Správné je tvrzení B: zbraň kategorie PO nebo NO nelze přenechat osobě, jejíž totožnost přenechávající nezná. Odpověď A je chybná ve věku, obecně lze PO nebo NO přenechat plně svéprávné zletilé osobě, nikoli patnáctileté. Odpověď C je chybná ve věku i druhu zbraně: paintballovou, airsoftovou nebo jinou plynovou zbraň kategorie NO lze se souhlasem zákonného zástupce přenechat osobě, která dosáhla 15 let, nikoli 10 let.",
@@ -4375,7 +4375,7 @@
    "o": [
     "dosáhla věku alespoň 12 let a s ohledem na stupeň jejího fyzického a rozumového vývinu lze předpokládat, že s touto zbraní bude nakládat bezpečně.",
     "dosáhla věku 15 let; s přenecháním takové zbraně této osobě musí udělit souhlas její zákonný zástupce, opatrovník nebo poručník.",
-    "je plně svéprávná, zletilá a má místo pobytu na území České republiky; přenechání paintballové a airsotiové zbraně nebo jiné plynové zbraně kategorie NO osobě mladší 18 let zákon o zbraních a střelivu nepřipoušti."
+    "je plně svéprávná, zletilá a má místo pobytu na území České republiky; přenechání paintballové a airsoftové zbraně nebo jiné plynové zbraně kategorie NO osobě mladší 18 let zákon o zbraních a střelivu nepřipouští."
    ],
    "a": 1,
    "e": "Paintballovou, airsoftovou nebo jinou plynovou zbraň kategorie NO lze přenechat osobě, která dosáhla 15 let, pokud s tím souhlasí její zákonný zástupce, opatrovník nebo poručník. Odpověď A uvádí smyšlenou hranici 12 let a neurčité kritérium vyspělosti bez souhlasu zástupce. Odpověď C je chybná, protože zákon přenechání osobám mladším 18 let u těchto zbraní výslovně připouští.",
@@ -4472,7 +4472,7 @@
    "q": "Zbraň kategorie PO nebo NO a střelivo pro takovou zbraň lze svěřit pouze:",
    "o": [
     "za dohledu osoby oprávněné s takovou zbraní a střelivem nakládat.",
-    "jde-li o zbraň a střelivo ověřené pro civilní použiti podle zákona o ověřování střelných zbraní a střeliva.",
+    "jde-li o zbraň a střelivo ověřené pro civilní použití podle zákona o ověřování střelných zbraní a střeliva.",
     "jde-li o zbraň a střelivo označené identifikačními údaji v souladu se zákonem o zbraních a střelivu."
    ],
    "a": 0,
@@ -4499,9 +4499,9 @@
    "t": 1,
    "q": "Pro nošení zbraně platí, že:",
    "o": [
-    "skryté nošení zbraně se vyžaduje pouze v případě, že zbraň nosí držitel rozšířeného zbrojního oprávnění; držitel obecného zbrojního oprávnění je oprávněn zbraň skrytě nebo viditelně, pokud tim není ohrožen život, zdraví, majetek nebo veřejný pořádek.",
+    "skryté nošení zbraně se vyžaduje pouze v případě, že zbraň nosí držitel rozšířeného zbrojního oprávnění; držitel obecného zbrojního oprávnění je oprávněn zbraň skrytě nebo viditelně, pokud tím není ohrožen život, zdraví, majetek nebo veřejný pořádek.",
     "nejde-li o nošení zbraně v provozovně držitele zbrojní licence, na střelnici nebo v jiném zřetelně ohraničeném prostoru, ve kterém se se zbraní nakládá se souhlasem jeho majitele, nájemce nebo provozovatele, nebo o viditelné nošení anebo přepravu zbraně v souladu pravidly stanovenými zákonem o zbraních a střelivu, zbraň musí být nošena skrytě.",
-    "nejde-li o nošení zbraně ve zřetelně ohraničeném prostoru, nesmí být zbraň nošena v nabitim stavu a zásobníky nebo nábojová schránka zbraně musí být prázdné."
+    "nejde-li o nošení zbraně ve zřetelně ohraničeném prostoru, nesmí být zbraň nošena v nabitím stavu a zásobníky nebo nábojová schránka zbraně musí být prázdné."
    ],
    "a": 1,
    "e": "Obecným pravidlem je skryté nošení zbraně; výjimkou je nošení v provozovně držitele licence, na střelnici nebo v jiném zřetelně ohraničeném prostoru se souhlasem jeho majitele či provozovatele a viditelné nošení nebo přeprava podle zákonných pravidel. Odpověď A je chybná, povinnost skrytého nošení platí pro každého držitele, nejen pro držitele rozšířeného oprávnění. Odpověď C je chybná, zákon obecně nezakazuje nosit zbraň nabitou, nošená zbraň pro ochranu je nabitá typicky.",
@@ -4528,8 +4528,8 @@
    "q": "Vyberte správné tvrzení:",
    "o": [
     "obecně platí, že zbraň musí být nošena skrytě; to neplatí v případech stanovených v zákoně o zbraních a střelivu.",
-    "obecně plati, že zbraň může být nošena viditelně.",
-    "zbraň musí být nošena skrytě; místa, na kterých je možné nosit zbraň viditelně, stanoví v rozhodnuti krajské ředitelství policie."
+    "obecně platí, že zbraň může být nošena viditelně.",
+    "zbraň musí být nošena skrytě; místa, na kterých je možné nosit zbraň viditelně, stanoví v rozhodnutí krajské ředitelství policie."
    ],
    "a": 0,
    "e": "Zákon stanoví jako obecné pravidlo skryté nošení zbraně a výjimky (viditelné nošení při akcích a činnostech, nošení v ohraničených prostorech, přeprava) vymezuje sám. Odpověď B obrací pravidlo a výjimku. Odpověď C je chybná, místa pro viditelné nošení nestanoví krajské ředitelství policie rozhodnutím, ale vyplývají přímo ze zákona.",
@@ -4753,7 +4753,7 @@
    "o": [
     "nemusí být zabezpečeny jinak standardním fyzickým zabezpečením s technickými parametry stanovenými zákonem o zbraních a střelivu a nařízením vlády a lze je zabezpečit pouze vhodným způsobem, pokud jde například o jejich dočasné uložení v obydlí nebo jiném obdobném prostoru, nebo jejich krátkodobé uložení ve vozidle.",
     "musí být zabezpečeny standardním způsobem, a to uložením ve schváleném skříňovém trezoru, který musí být vybaven mechanickým nebo elektronickým číslicovým zámkem, mít minimální tloušťku stěny 25 mm a být současně ukotven do zdi, podlahy a stropu, nebo do podlahy nebo stropu a současně alespoň ke dvěma stěnám.",
-    "nemusí být zabezpečeny jinak standardním fyzickým zabezpečením s technickými parametry stanovenými zákonem o zbraních a střelivu a nařízením vlády a lze je zabezpečit libovolným způsobem, pokud jde například o jejich dočasné uložení v místě použiti, jako například na střelnici, v zaměstnání nebo na loveckém stanovišti."
+    "nemusí být zabezpečeny jinak standardním fyzickým zabezpečením s technickými parametry stanovenými zákonem o zbraních a střelivu a nařízením vlády a lze je zabezpečit libovolným způsobem, pokud jde například o jejich dočasné uložení v místě použití, jako například na střelnici, v zaměstnání nebo na loveckém stanovišti."
    ],
    "a": 0,
    "e": "Nejvýše 2 zbraně kategorie R2, R3 nebo R4 a nejvýše 1 000 nábojů kategorie S2 nebo S3 lze zabezpečit jen vhodným způsobem bez standardního technického zabezpečení, typicky při dočasném uložení v obydlí nebo krátkodobém uložení ve vozidle. Odpověď B vymýšlí přísné parametry trezoru (tloušťka stěny, ukotvení), které pro tak malý počet neplatí. Odpověď C je chybná slovem libovolným, zákon vyžaduje vhodný způsob zabezpečení, a uvádí jiné příklady, než na které zákon míří.",
@@ -4765,7 +4765,7 @@
    "t": 1,
    "q": "Osoba, která současně nenakládá s více než celkem 2 zbraněmi kategorie R2, R3 nebo R4 nebo více než celkem 1000 náboji kategorie S2 nebo S3:",
    "o": [
-    "je oprávněna takové zbraně nebo střelivo zabezpečovat stejným technickým způsobem, jaký zákon o zbraních a střelivu a nařízení vlády stanovuje pro zbraně kategorie PO a NO, tedy například uložením v uzamčené celoocelové schráně se stěnou o tloušťce minimálně 1,5 mm a vybavené zámkem s vysokou bezpečnosti zařazeným do třídy A nebo vyšší třídy podle technické normy ČSN EN 1300.",
+    "je oprávněna takové zbraně nebo střelivo zabezpečovat stejným technickým způsobem, jaký zákon o zbraních a střelivu a nařízení vlády stanovuje pro zbraně kategorie PO a NO, tedy například uložením v uzamčené celoocelové schráně se stěnou o tloušťce minimálně 1,5 mm a vybavené zámkem s vysokou bezpečností zařazeným do třídy A nebo vyšší třídy podle technické normy ČSN EN 1300.",
     "je může zabezpečovat také uložením ve vozidle, přičemž ale souvislá doba uložení nesmí přesáhnout 2 týdny.",
     "je může zabezpečovat při jejich uložení jiným vhodným způsobem mimo zákonem o zbraních a střelivu a nařízením vlády definovaný režim technického zabezpečení."
    ],
@@ -4808,7 +4808,7 @@
    "q": "K žádosti o povolení jiného způsobu zabezpečení zbraní nebo střeliva žadatel přiloží:",
    "o": [
     "projekt jiného způsobu zabezpečení, o jehož povolení žádá.",
-    "znalecký posudek z oboru ochrana, obrana a bezpečnost, kterým se prokazuje existence potřeby jiného způsobu zabezpečení; není-li prokázán opak, je krajské ředitelství policie závěrem takového znaleckého posudku v rozhodnuti o povolení jiného způsobu zabezpečení vázáno.",
+    "znalecký posudek z oboru ochrana, obrana a bezpečnost, kterým se prokazuje existence potřeby jiného způsobu zabezpečení; není-li prokázán opak, je krajské ředitelství policie závěrem takového znaleckého posudku v rozhodnutí o povolení jiného způsobu zabezpečení vázáno.",
     "územně plánovací dokumentaci prokazující, že v místě, pro které je o povolení jiného způsobu zabezpečení žádáno, je nakládání se zbraněmi a střelivem možné."
    ],
    "a": 0,
@@ -4822,7 +4822,7 @@
    "q": "Pokud orgán veřejné moci vynucuje zákaz vstupu se zbraní do svých úředních nebo chráněných prostor:",
    "o": [
     "je dle zákona o zbraních a střelivu zakázáno vstupovat do takových prostor, do perimetru 150 m kolem objektů, v nichž se takové prostory nacházejí, a na přístupové cesty k nim; porušení tohoto zákazu má za následek ztrátu spolehlivosti podle zákona o zbraních a střelivu.",
-    "je držitel zbrojního oprávnění oprávněn předat zbraň podléhající registraci a střelivo kategorie S2 nebo S3 zaměstnanci zajišťujícímu pro takový orgán veřejné moci provoz recepce nebo ostrahy; zaměstnanec zajišťující provoz recepce nebo ostrahy zbraň a střelivo po převzeti zkontroluje a vydá držiteli zbrojního oprávnění potvrzení, ve kterém musí být mimo jiné uveden též zaměstnavatel takového zaměstnance, pokud jím je soukromá bezpečnostní služba.",
+    "je držitel zbrojního oprávnění oprávněn předat zbraň podléhající registraci a střelivo kategorie S2 nebo S3 zaměstnanci zajišťujícímu pro takový orgán veřejné moci provoz recepce nebo ostrahy; zaměstnanec zajišťující provoz recepce nebo ostrahy zbraň a střelivo po převzetí zkontroluje a vydá držiteli zbrojního oprávnění potvrzení, ve kterém musí být mimo jiné uveden též zaměstnavatel takového zaměstnance, pokud jím je soukromá bezpečnostní služba.",
     "umožní jejímu držiteli při vstupu do takových prostor bezpečné uložení krátké zbraně."
    ],
    "a": 2,
@@ -4879,7 +4879,7 @@
    "o": [
     "trvalé, je zakázáno existující označení zbraně identifikačními údaji odstraňovat.",
     "trvalé, pokud je takové označení uvedeno v centrálním registru zbraní; změnu označení smí její hlavní držitel provádět nejvíce jednou ročně a je povinen takovou změnu ohlásit ve lhůtě 10 pracovních dnů krajskému ředitelství policie.",
-    "trvalé, pokud to umožňuje materiál, ze kterého jsou hlavní části zbraně vyrobeny; odstraňovat existující označení zbraně identifikačními údaji je dovoleno, pouze pokud se tim neznemožní nebo významně neztiží možnost individuální identifikace zbraně."
+    "trvalé, pokud to umožňuje materiál, ze kterého jsou hlavní části zbraně vyrobeny; odstraňovat existující označení zbraně identifikačními údaji je dovoleno, pouze pokud se tím neznemožní nebo významně neztíží možnost individuální identifikace zbraně."
    ],
    "a": 0,
    "e": "Označení zbraně identifikačními údaji musí být trvalé a existující označení je zakázáno odstraňovat; odstranění nebo pozměnění identifikačního označení je navíc trestným činem. Odpověď B vymýšlí možnost měnit označení jednou ročně s ohlášením policii. Odpověď C vymýšlí výjimky podle materiálu a připouští odstranění označení, což zákon zakazuje bez výjimky.",
@@ -4962,7 +4962,7 @@
    "q": "Pravidelné školení osoby, která se v rámci činnosti držitele zbrojní licence podílí na nakládání se zbraněmi podléhajícími registraci, zbraněmi kategorie PO nebo střelivem kategorie S1, S2 nebo S3, musí být zajištěno:",
    "o": [
     "alespoň jednou za 3 roky.",
-    "do 10 pracovních dnů od konce každého kalendářního čtvrtleti; v případě osob, které mají alespoň úplné střední vzdělání s maturitou, postačuje pravidelné školení zajistit do 10 pracovních dnů od konce každého kalendářního pololeti.",
+    "do 10 pracovních dnů od konce každého kalendářního čtvrtletí; v případě osob, které mají alespoň úplné střední vzdělání s maturitou, postačuje pravidelné školení zajistit do 10 pracovních dnů od konce každého kalendářního pololetí.",
     "alespoň jednou ročně."
    ],
    "a": 2,
@@ -5019,7 +5019,7 @@
    "o": [
     "úprava zbraně, kterou dochází ke změně kategorie zbraně, ke změně druhu nebo funkce zbraně anebo ke znemožnění anebo ztížení budoucí balistické identifikace zbraně.",
     "poškození nebo degradace zbraně takového rozsahu, že její uschopnění ke střelbě je vyloučeno.",
-    "každá úprava zbraně provedená průmyslovým nebo řemeslným způsobem, při které dochází k nerozbornému spojení komponentů zbraně, například svarem nebo nýtováním, nebo k rozdělení anebo redukci původně celistvých součásti zbraně, například obráběním nebo broušením."
+    "každá úprava zbraně provedená průmyslovým nebo řemeslným způsobem, při které dochází k nerozbornému spojení komponentů zbraně, například svarem nebo nýtováním, nebo k rozdělení anebo redukci původně celistvých součástí zbraně, například obráběním nebo broušením."
    ],
    "a": 0,
    "e": "Zákon definuje nevratnou úpravu podle jejího účinku: jde o úpravu, kterou se mění kategorie zbraně, druh nebo funkce zbraně, anebo se znemožňuje či ztěžuje budoucí balistická identifikace zbraně (např. výměna hlavně). Odpověď B popisuje poškození nebo degradaci, což není úprava, ale stav zbraně. Odpověď C váže pojem na způsob provedení (svařování, broušení), ale zákon na technologii nehledí, rozhodující je výsledek úpravy.",
@@ -5101,7 +5101,7 @@
    "t": 1,
    "q": "Krajské ředitelství policie může v povolení nevratné úpravy zbraně stanovit:",
    "o": [
-    "povinnost předložit po provedení nevratné úpravy zbraně tuto zbraň Ministerstvu vnitra k rozhodnuti o její nové kategorii.",
+    "povinnost předložit po provedení nevratné úpravy zbraně tuto zbraň Ministerstvu vnitra k rozhodnutí o její nové kategorii.",
     "že nevratnou úpravu zbraně provede konkrétní držitel zbrojní licence skupiny ZL2 odlišný od žadatele o vydání povolení nevratné úpravy zbraně, pokud je to nezbytné z důvodu zajišťování vnitřního pořádku nebo bezpečnosti.",
     "technické podmínky provedení nevratné úpravy, povinnost doložení příslušné technické dokumentace nebo povinnost předložit zbraň po provedení nevratné úpravy krajskému ředitelství policie, a to za účelem zajištění souladu nevratné úpravy s navrhovanou změnou kategorie zbraně nebo za účelem vykonání dozoru nad technickou úrovní nevratné úpravy zbraně nebo nad jejím prováděním."
    ],
@@ -5172,7 +5172,7 @@
    "q": "Pokud byla zbraň znehodnocena v souladu se stanovenými technickými požadavky, Český úřad pro zkoušení zbraní a střeliva nebo Ministerstvo obrany po provedené kontrole:",
    "o": [
     "označí zbraň kontrolní znehodnocovací značkou a údaj o zbrani vymaže z centrálního registru zbraní.",
-    "vydá verifikační rozhodnuti, které se doručí vlastníku zbraně a Ministerstvu vnitra; verifikační rozhodnuti se uveřejní na internetových stránkách Českého úřadu pro zkoušení zbraní a střeliva nebo Ministerstva obrany.",
+    "vydá verifikační rozhodnutí, které se doručí vlastníku zbraně a Ministerstvu vnitra; verifikační rozhodnutí se uveřejní na internetových stránkách Českého úřadu pro zkoušení zbraní a střeliva nebo Ministerstva obrany.",
     "vydá certifikát znehodnocené zbraně a označí znehodnocenou zbraň svou verifikační znehodnocovací značkou; číslo certifikátu znehodnocené zbraně zapíše Český úřad pro zkoušení zbraní a střeliva nebo Ministerstvo obrany do centrálního registru zbraní."
    ],
    "a": 2,
@@ -5185,7 +5185,7 @@
    "t": 1,
    "q": "Osoba, která není držitelem zbrojní licence skupiny ZL1, je oprávněna vyrábět, přebíjet, delaborovat, znehodnocovat nebo ničit střelivo, se kterým je oprávněna nakládat, nebo zhotovovat jeho řezy:",
    "o": [
-    "v množství, které nepřesáhne 10 000 nábojů v průběhu 12 měsíců po sobě jdoucích; nezpracované výbušné látky a zápalky, jakož i výbušné látky a zápalky získané delaborací musí být odevzdány krajskému ředitelství policie k likvidaci, a to nejpozději ke dni uplynuti expirace stanovené výrobcem těchto výbušných látek a zápalek.",
+    "v množství, které nepřesáhne 10 000 nábojů v průběhu 12 měsíců po sobě jdoucích; nezpracované výbušné látky a zápalky, jakož i výbušné látky a zápalky získané delaborací musí být odevzdány krajskému ředitelství policie k likvidaci, a to nejpozději ke dni uplynutí expirace stanovené výrobcem těchto výbušných látek a zápalek.",
     "pouze pro vlastní potřebu a při tom postupuje tak, aby nebyl ohrožen život, zdraví nebo majetek.",
     "pouze v případě nábojů do ráže 9 mm v případě kulového střeliva a do ráže 12 v případě brokového střeliva; vyrábět, přebíjet, delaborovat, znehodnocovat nebo ničit náboje s okrajovým zápalem je oprávněna plně svéprávná zletilá osoba a náboje se středovým zápalem držitel zbrojního oprávnění nebo zbrojní licence skupiny ZL2 nebo ZL3."
    ],
@@ -5200,7 +5200,7 @@
    "q": "Přebíjené střelivo zhotovené osobou, která není držitelem zbrojní licence skupiny ZL1:",
    "o": [
     "nepodléhá povinnosti označení a ověření.",
-    "musí být v přiměřené době po svém přebiti předáno držiteli zbrojní licence skupiny ZL1 k označení a ověření.",
+    "musí být v přiměřené době po svém přebití předáno držiteli zbrojní licence skupiny ZL1 k označení a ověření.",
     "se považuje za označené a ověřené v souladu se zákonem o zbraních a střelivu, není-li prokázán opak."
    ],
    "a": 0,
@@ -5229,7 +5229,7 @@
    "o": [
     "kterými jsou střely a nábojnice, lze nakládat pouze v souladu s technickými požadavky a v množství, které stanoví vláda nařízením.",
     "kterými jsou zápalky, střeliviny a střely obsahující aktivní náplň, lze nakládat pouze v souladu s technickými požadavky a v množství, které stanoví vláda nařízením.",
-    "kterými jsou zápalky, střeliviny a střely obsahující aktivní náplň, lze nakládat pouze v rozsahu stanoveném rozhodnutim krajského ředitelství policie."
+    "kterými jsou zápalky, střeliviny a střely obsahující aktivní náplň, lze nakládat pouze v rozsahu stanoveném rozhodnutím krajského ředitelství policie."
    ],
    "a": 1,
    "e": "Aktivními komponenty střeliva jsou zápalky, střeliviny (prachy) a střely obsahující aktivní náplň, tedy součásti, které obsahují výbušnou nebo jinak aktivní látku. Nakládat s nimi lze jen v souladu s technickými požadavky a v množství stanoveném nařízením vlády. Nábojnice a běžné střely v odpovědi A nejsou aktivní, jsou to inertní kusy kovu. O množství nerozhoduje krajské ředitelství policie, ale nařízení vlády.",
@@ -5311,8 +5311,8 @@
    "t": 1,
    "q": "Kdo na území České republiky dočasně používá zbraň, která sem byla dočasně přeshraničně přemístěna v souladu s § 97 a násl. zákona o zbraních a střelivu:",
    "o": [
-    "není oprávněn současně přepravit střelivo pro takovou zbraň v množství odpovídajícím účelu dočasného použiti.",
-    "je oprávněn současně přepravit střelivo pro takovou zbraň v množství odpovídajícím účelu dočasného použiti, pokud s tim Policejní prezidium vyslovilo předem souhlas.",
+    "není oprávněn současně přepravit střelivo pro takovou zbraň v množství odpovídajícím účelu dočasného použití.",
+    "je oprávněn současně přepravit střelivo pro takovou zbraň v množství odpovídajícím účelu dočasného použití, pokud s tím Policejní prezidium vyslovilo předem souhlas.",
     "je oprávněn současně přepravit střelivo pro takovou zbraň v množství odpovídajícím účelu dočasného použití."
    ],
    "a": 2,
@@ -5325,7 +5325,7 @@
    "t": 1,
    "q": "Vyberte správné tvrzení:",
    "o": [
-    "Držitel evropského zbrojního pasu vydávaného jiným členským státem je oprávněn bez jiného předchozího povolení dočasně na území České republiky přemístit a používat zbraň kategorie R1, R2, R3 nebo R4 v něm zapsanou; chce-li za timto účelem přes území České republiky cestovat do jiného státu, potřebuje další povolení.",
+    "Držitel evropského zbrojního pasu vydávaného jiným členským státem je oprávněn bez jiného předchozího povolení dočasně na území České republiky přemístit a používat zbraň kategorie R1, R2, R3 nebo R4 v něm zapsanou; chce-li za tímto účelem přes území České republiky cestovat do jiného státu, potřebuje další povolení.",
     "Držitel evropského zbrojního pasu vydávaného jiným členským státem je za účelem uvedeným v § 81 odst. 1 zákona o zbraních a střelivu oprávněn bez jiného předchozího povolení dočasně na území České republiky přemístit a používat zbraň kategorie R2, R3, R4 nebo PO nebo palnou zbraň kategorie NO v něm zapsanou nebo za tímto účelem přes území České republiky cestovat do jiného státu.",
     "Držitel evropského zbrojního pasu vydávaného jiným členským státem je oprávněn dočasně přemístit a používat zbraň kategorie R1, R2, R3 nebo R4 v něm zapsanou na území České republiky; tuto zbraň je bez dalšího také oprávněn nosit skrytě za účelem ochrany, života nebo majetku."
    ],
@@ -5341,7 +5341,7 @@
    "o": [
     "není možné.",
     "je možné rozhodnutím krajského ředitelství policie z důvodu ochrany vnitřního pořádku nebo bezpečnosti na dobu, po kterou je dán důvod pro zajištění zbraně, střeliva nebo souvisejícího dokladu nebo listiny.",
-    "je možné rozhodnutim zastupitelského úřadu České republiky nejdéle na dobu 30 dní."
+    "je možné rozhodnutím zastupitelského úřadu České republiky nejdéle na dobu 30 dní."
    ],
    "a": 1,
    "e": "Krajské ředitelství policie může z důvodu ochrany vnitřního pořádku nebo bezpečnosti pozastavit platnost zbrojního průvodního listu nebo evropského zbrojního pasu, a to na dobu, po kterou trvá důvod pro zajištění zbraně, střeliva nebo dokladu. Pozastavení je tedy možné, odpověď A je chybná. Zastupitelský úřad takovou pravomoc nemá a lhůta 30 dní je vymyšlená.",
@@ -5354,8 +5354,8 @@
    "q": "Mezi důvody zániku platnosti zbrojního průvodního listu nebo evropského zbrojního pasu vydávaného Českou republikou nepatří:",
    "o": [
     "uplynutí doby 30 dnů od jejich vydání nebo od vydání rozhodnutí o pozastavení jejich platnosti.",
-    "nabyti právní moci rozhodnuti o jejich odněti, ohlášení jejich ztráty nebo odcizení nebo smrt jejich držitele.",
-    "uskutečnění dočasného přeshraničního přemístění nebo použiti, pro které byl zbrojní průvodní list vydán."
+    "nabytí právní moci rozhodnutí o jejich odnětí, ohlášení jejich ztráty nebo odcizení nebo smrt jejich držitele.",
+    "uskutečnění dočasného přeshraničního přemístění nebo použití, pro které byl zbrojní průvodní list vydán."
    ],
    "a": 0,
    "e": "Platnost zbrojního průvodního listu nebo evropského zbrojního pasu zaniká například nabytím právní moci rozhodnutí o odnětí, ohlášením ztráty nebo odcizení, smrtí držitele, nebo tím, že se uskutečnilo přemístění, pro které byl průvodní list vydán. Automatický zánik po 30 dnech od vydání nebo od pozastavení platnosti zákon nezná, pozastavení trvá po dobu důvodu, nikoli pevných 30 dní. Odpověď A je tedy důvodem, který mezi zákonné důvody nepatří.",
@@ -5409,9 +5409,9 @@
    "t": 1,
    "q": "Hlášení přepravy zbraní nebo střeliva musí být provedeno:",
    "o": [
-    "písemně zasláním na adresu Policejního prezidia nejméně 5 kalendářních dnů před započetim přepravy.",
+    "písemně zasláním na adresu Policejního prezidia nejméně 5 kalendářních dnů před započetím přepravy.",
     "prostřednictvím centrálního registru zbraní nejméně 1 hodinu před započetím přepravy.",
-    "elektronicky vyplněním formuláře na webových stránkách Policie České republiky nejméně 24 hodin před započetim přepravy."
+    "elektronicky vyplněním formuláře na webových stránkách Policie České republiky nejméně 24 hodin před započetím přepravy."
    ],
    "a": 1,
    "e": "Hlášení přepravy se provádí elektronicky prostřednictvím centrálního registru zbraní, a to nejméně 1 hodinu před zahájením přepravy. Písemné zaslání na Policejní prezidium s pětidenním předstihem (odpověď A) ani webový formulář s předstihem 24 hodin (odpověď C) zákon nestanoví. Při učení je snadné zaměnit lhůtu, proto si pamatujte: registr a jedna hodina.",
@@ -5494,7 +5494,7 @@
    "q": "Pokud vlastník zbraně nebo střeliva uložených u krajského ředitelství policie tyto nepřevezme do 12 měsíců ode dne doručení výzvy k převzetí nebo uveřejnění informace o nálezu zbraně nebo střeliva:",
    "o": [
     "má se za to, že je opustil.",
-    "krajské ředitelství policie doručí opakovanou výzvu k převzeti nebo opakovaně uveřejní informace o nálezu zbraně nebo střeliva po dobu dalších 12 měsíců.",
+    "krajské ředitelství policie doručí opakovanou výzvu k převzetí nebo opakovaně uveřejní informace o nálezu zbraně nebo střeliva po dobu dalších 12 měsíců.",
     "krajské ředitelství předá zbraň nebo střelivo pověřenému zástupci obecního úřadu obce, na jejímž území byly zbraň nebo střelivo nalezeny."
    ],
    "a": 0,
@@ -5536,7 +5536,7 @@
    "q": "Zbraň nebo střelivo k úřednímu zničení:",
    "o": [
     "musí být označeno likvidační značkou, kterou na zbraň vyznačí Český úřad pro zkoušení zbraní a střeliva; likvidační značku na základní balení střeliva vyznačuje vhodným způsobem osoba, která střelivo k úřednímu zničení předává.",
-    "se předává vždy pouze během posledních 10 pracovních dnů v kalendářním čtvrtleti, a to buď osobně nebo prostřednictvím poskytovatele poštovních služeb.",
+    "se předává vždy pouze během posledních 10 pracovních dnů v kalendářním čtvrtletí, a to buď osobně nebo prostřednictvím poskytovatele poštovních služeb.",
     "se předává prostřednictvím krajského ředitelství policie; zbraň nebo střelivo předané k úřednímu zničení předáním krajskému ředitelství policie připadá do vlastnictví státu."
    ],
    "a": 2,
@@ -5565,7 +5565,7 @@
    "o": [
     "instituce zřízená zákonem nebo zřízená jinou takovou institucí, která není vyňatou veřejnoprávní institucí, jde například o obce nebo Českou národní banku; pro nevyňaté veřejnoprávní instituce zákon o zbraních a střelivu umožňuje použít podobný právní režim jako v případě držitelů zbrojních licencí, který však může být podle povahy činnosti nevyňaté veřejnoprávní instituce modifikován tzv. souhlasem Policejního prezidia České republiky.",
     "ozbrojený bezpečnostní sbor nebo zpravodajská služby, ozbrojené síly České republiky, Vojenská policie, Ministerstvo vnitra, Ministerstvo obrany a Správa státních hmotných rezerv.",
-    "držitel zbrojní licence, který je současně subjektem kritické infrastruktury podle jiného právního předpisu, pokud takový subjekt požádá o přiznání statusu nevyňaté veřejnoprávní instituce, a to vždy na dobu nejvýše 10 let; o přiznání statusu nevyňaté instituce lze na žádost držitele zbrojní licence, který je současně subjektem kritické infrastruktury, rozhodnout též ve lhůtě 2 měsíců přede dnem uplynuti platnosti dosavadního rozhodnuti o přiznání statusu nevyňaté veřejnoprávní instituce, a to i opakovaně."
+    "držitel zbrojní licence, který je současně subjektem kritické infrastruktury podle jiného právního předpisu, pokud takový subjekt požádá o přiznání statusu nevyňaté veřejnoprávní instituce, a to vždy na dobu nejvýše 10 let; o přiznání statusu nevyňaté instituce lze na žádost držitele zbrojní licence, který je současně subjektem kritické infrastruktury, rozhodnout též ve lhůtě 2 měsíců přede dnem uplynutí platnosti dosavadního rozhodnutí o přiznání statusu nevyňaté veřejnoprávní instituce, a to i opakovaně."
    ],
    "a": 0,
    "e": "Nevyňatá veřejnoprávní instituce je instituce zřízená zákonem (nebo jinou takovou institucí), která není vyňatou institucí, například obec nebo Česká národní banka. Zákon pro ně umožňuje režim obdobný zbrojní licenci, modifikovaný souhlasem Policejního prezidia. Odpověď B vyjmenovává naopak vyňaté instituce (ozbrojené sbory, armáda, ministerstva), na které se zákon vztahuje jen omezeně. Status pro subjekty kritické infrastruktury na 10 let v odpovědi C je vymyšlený.",
@@ -5607,7 +5607,7 @@
    "o": [
     "příslušník policie nebo jiného bezpečnostního sboru anebo příslušník Ministerstva vnitra.",
     "příslušník policie.",
-    "krajské ředitelství policie, a to rozhodnutim vydaným ve správním řízení."
+    "krajské ředitelství policie, a to rozhodnutím vydaným ve správním řízení."
    ],
    "a": 1,
    "e": "Zadržení je rychlý faktický úkon na místě, proto je k němu oprávněn příslušník policie. Příslušníci jiných bezpečnostních sborů ani zaměstnanci Ministerstva vnitra toto oprávnění nemají. Krajské ředitelství policie rozhoduje ve správním řízení o jiném institutu, o zajištění zbraně, nikoli o zadržení.",
@@ -5635,7 +5635,7 @@
    "o": [
     "zadržet zbraň, se kterou osoba nakládá, a případně také související doklad nebo listinu.",
     "rozhodnout o zajištění zbraně a souvisejícího dokladu nebo listiny.",
-    "rozhodnout o odněti zbrojního oprávnění."
+    "rozhodnout o odnětí zbrojního oprávnění."
    ],
    "a": 0,
    "e": "Účastník střelecké akce, který opakovaně neuposlechne bezpečnostní pokyny a ohrožuje ostatní, porušuje povinnost bezpečného nakládání se zbraní a ohrožuje zdraví. Přítomný policista proto může na místě zbraň a případně doklad zadržet. O zajištění zbraně rozhoduje krajské ředitelství ve správním řízení, nikoli policista na místě. O odnětí zbrojního oprávnění rovněž rozhoduje krajské ředitelství policie v řízení, nikoli jednotlivý policista.",
@@ -5647,7 +5647,7 @@
    "t": 1,
    "q": "Pokud nejsou zbraň nebo střelivo, které mají být zadrženy, na výzvu příslušníka policie neprodleně vydány a je-li to nezbytné pro ochranu života nebo zdraví:",
    "o": [
-    "zahájí krajské ředitelství bez zbytečného odkladu řízení o odněti zbrojního oprávnění, zbrojní licence nebo zapsané autorizace osoby, která nakládá se zbraněmi, které mají být zadrženy; taková osoba je povinna vydat zbraň nebo střelivo, které mají být zadrženy, nejpozději ke dni vydání rozhodnuti o odněti daného zbrojního oprávnění, zbrojní licence nebo zapsané autorizace.",
+    "zahájí krajské ředitelství bez zbytečného odkladu řízení o odnětí zbrojního oprávnění, zbrojní licence nebo zapsané autorizace osoby, která nakládá se zbraněmi, které mají být zadrženy; taková osoba je povinna vydat zbraň nebo střelivo, které mají být zadrženy, nejpozději ke dni vydání rozhodnutí o odnětí daného zbrojního oprávnění, zbrojní licence nebo zapsané autorizace.",
     "může příslušník policie předat řešení dané věci v rámci řízení o zajištění zbraně, střeliva nebo souvisejícího dokladu nebo listiny; příslušnou k zahájení a vedení tohoto řízení je Generální inspekce bezpečnostních sborů.",
     "může příslušník policie za účelem jejich zadržení vstoupit do obydlí, jiných prostor nebo na pozemek, má-li důvodné podezření, že se zde zbraň nebo střelivo nalézají."
    ],
@@ -5661,7 +5661,7 @@
    "t": 1,
    "q": "O zajištění zbraně, střeliva nebo souvisejícího dokladu nebo listiny může z některého z důvodů uvedených v zákoně o zbraních a střelivu rozhodnout:",
    "o": [
-    "kterýkoli příslušník policie v rámci svých pravomocí, rozhodnuti musí ovšem vyhotovit písemně a doručit tomu, vůči komu směřuje, a to nejméně dva dny před samotným zajištěním zbraně, střeliva nebo souvisejícího dokladu nebo listiny.",
+    "kterýkoli příslušník policie v rámci svých pravomocí, rozhodnutí musí ovšem vyhotovit písemně a doručit tomu, vůči komu směřuje, a to nejméně dva dny před samotným zajištěním zbraně, střeliva nebo souvisejícího dokladu nebo listiny.",
     "krajské ředitelství policie, a to ve správním řízení, ve kterém může být vydání rozhodnutí o zajištění prvním krokem, a odvolání proti tomuto rozhodnutí nemá odkladný účinek.",
     "krajské ředitelství policie, Policejní prezidium České republiky, Ministerstvo vnitra, Český úřad pro zkoušení zbraní a střeliva a v případě aktivních komponentů střeliva také Český báňský úřad."
    ],
@@ -5677,7 +5677,7 @@
    "o": [
     "krajské ředitelství policie může rozhodnout o zajištění zbraně podléhající registraci nebo zbraně kategorie PO, střeliva kategorie S1, S2 nebo S3 nebo souvisejícího dokladu nebo listiny.",
     "příslušník policie a v naléhavých případech též zdravotník nebo jakákoli odborně způsobilá fyzická nebo právnická osoba zbraň nebo střelivo zadrží.",
-    "je taková osoba povinna s takovou zbraní nebo střelivem nemanipulovat, nesmí s ní nakládat na místě veřejnosti přístupném, zejména pak ji nesmí nosit, nesmí ji používat ke střelbě a je povinna dané podezření bez zbytečného odkladu oznámit krajskému ředitelství policie k přijeti dalších opatření."
+    "je taková osoba povinna s takovou zbraní nebo střelivem nemanipulovat, nesmí s ní nakládat na místě veřejnosti přístupném, zejména pak ji nesmí nosit, nesmí ji používat ke střelbě a je povinna dané podezření bez zbytečného odkladu oznámit krajskému ředitelství policie k přijetí dalších opatření."
    ],
    "a": 0,
    "e": "Podezření, že zdravotní stav držitele představuje při nakládání se zbraní ohrožení života nebo zdraví, je jedním ze zákonných důvodů, pro které může krajské ředitelství policie rozhodnout o zajištění zbraně, střeliva nebo dokladu. Zdravotník ani jiná odborně způsobilá osoba zbraň zadržet nemůže, zadržení přísluší jen policistovi. Odpověď C konstruuje povinnosti držitele a oznamovací povinnost vůči sobě samému, které zákon nestanoví.",
@@ -5690,7 +5690,7 @@
    "q": "Existuje-li podezření, že zdravotní stav osoby, která nakládá se zbraní podléhající registraci nebo zbraní kategorie PO nebo střelivem kategorie S1, S2 nebo S3, představuje v souvislosti s tímto nakládáním ohrožení života nebo zdraví:",
    "o": [
     "krajské ředitelství policie oznámí tuto skutečnost ošetřujícímu lékaři; další opatření může krajské ředitelství policie učinit až na základě postupu určeného ošetřujícím lékařem.",
-    "krajské ředitelství policie rozhodne o odněti zbrojního oprávnění.",
+    "krajské ředitelství policie rozhodne o odnětí zbrojního oprávnění.",
     "krajské ředitelství policie vyzve danou osobu, aby se dostavila k lékařské prohlídce k vyšetření jejího zdravotního stavu, současně s výzvou doručí rozhodnutí o zajištění zbraně, střeliva nebo souvisejícího dokladu nebo listiny, s nimiž taková osoba nakládá."
    ],
    "a": 2,
@@ -5704,7 +5704,7 @@
    "q": "Pokud krajské ředitelství policie obdrží například informaci zpravodajské služby, že držitel zbraně nebo střeliva představuje vážné nebezpečí pro vnitřní pořádek nebo bezpečnost:",
    "o": [
     "může rozhodnout o zajištění zbraně, střeliva nebo souvisejícího dokladu nebo listiny.",
-    "může rozhodnout o odněti zbrojního oprávnění.",
+    "může rozhodnout o odnětí zbrojního oprávnění.",
     "vezme tuto informaci na vědomí; další opatření může činit až na základě výsledku řízení, bylo-li s takovou osobou zahájeno."
    ],
    "a": 0,
@@ -8547,7 +8547,7 @@
    "t": 3,
    "q": "Právo bránit život svůj či život jiného člověka i se zbraní je podle Listiny základních práv a svobod zaručeno za podmínek, které stanoví zákon; tímto zákonem se rozumí:",
    "o": [
-    "speciální prováděcí zákon, jehož přijeti je Listinou základních práv a svobod předvídáno, ale který doposud přijat nebyl, a předmětné právo tedy doposud uplatňovat nelze.",
+    "speciální prováděcí zákon, jehož přijetí je Listinou základních práv a svobod předvídáno, ale který doposud přijat nebyl, a předmětné právo tedy doposud uplatňovat nelze.",
     "konkrétně občanský zákoník, pokud jde o realizaci tohoto práva v občanském životě, a správní řád, pokud jde o jeho správné a řádné uplatňování před orgány veřejné moci.",
     "zejména trestní zákoník, pokud jde o vymezení podmínek použití zbraně mj. v nutné obraně a v krajní nouzi, a též zákon o zbraních, pokud jde o právo cíleně nakládat se střelnými zbraněmi za účelem ochrany života."
    ],
@@ -8563,7 +8563,7 @@
    "o": [
     "jsou synonyma téhož právního předpisu, konkrétně zákona č. 90/2024 Sb.",
     "jsou dva odlišné právní předpisy, které na sebe navzájem navazují.",
-    "jsou dva odlišné právní předpisy, přičemž zákon o zbraních a střelivu se týká nakládání se zbraněmi v civilní sféře, zatimco zákon o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek a bezpečnost upravuje nakládání se zbraněmi pouze u příslušníků ozbrojených sil."
+    "jsou dva odlišné právní předpisy, přičemž zákon o zbraních a střelivu se týká nakládání se zbraněmi v civilní sféře, zatímco zákon o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek a bezpečnost upravuje nakládání se zbraněmi pouze u příslušníků ozbrojených sil."
    ],
    "a": 1,
    "e": "Jde o dva odlišné předpisy, které na sebe navazují: zákon č. 90/2024 Sb., o zbraních a střelivu, upravuje civilní nakládání se zbraněmi, a zákon č. 14/2021 Sb., o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek a bezpečnost, upravuje zákaz ozbrojených skupin, systém střelecké přípravy a stanovenou zálohu státu. Odpověď A je chybně tvrdí, že jde o synonyma. Odpověď C chybně omezuje zákon č. 14/2021 Sb. na příslušníky ozbrojených sil; ten se naopak týká civilních držitelů zbraní, kteří se účastní střelecké přípravy.",
@@ -8631,7 +8631,7 @@
    "t": 3,
    "q": "Akreditovaná osoba podle zákona o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek a bezpečnost:",
    "o": [
-    "je osoba pověřená kontrolou nad dodržováním povinnosti podle zákona o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek a bezpečnost, například pokud jde o plnění podmínek akreditace vydané krajským vojenským velitelstvím ozbrojené skupině.",
+    "je osoba pověřená kontrolou nad dodržováním povinností podle zákona o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek a bezpečnost, například pokud jde o plnění podmínek akreditace vydané krajským vojenským velitelstvím ozbrojené skupině.",
     "je osoba, které byla udělena akreditace pro zajišťování kurzu v rámci programu střelecké přípravy.",
     "je osoba nadaná pravomocí dohlížet na zachování práva bránit život svůj či život jiného člověka i se zbraní v průběhu správního řízení."
    ],
@@ -8645,7 +8645,7 @@
    "t": 3,
    "q": "Kurzy střelecké přípravy pro oblast vnitřního pořádku a bezpečnosti České republiky, upravené nařízením vlády č. 255/2021 Sb., o provedení zákona o nakládání se zbraněmi v některých případech ovlivňujících vnitřní pořádek nebo bezpečnost České republiky:",
    "o": [
-    "jsou povinnou součásti přípravy na zkoušku odborné způsobilosti všech žadatelů o vydání zbrojního oprávnění.",
+    "jsou povinnou součástí přípravy na zkoušku odborné způsobilosti všech žadatelů o vydání zbrojního oprávnění.",
     "jsou dobrovolné.",
     "jsou povinné pouze pro žadatele o rozšířené zbrojní oprávnění."
    ],
@@ -8731,7 +8731,7 @@
    "o": [
     "nesplňuje stanovené technické požadavky, a nelze ji tedy považovat za platně ověřenou podle zákona o ověřování střelných zbraní a střeliva.",
     "splňuje stanovené technické požadavky, které byly podle zákona o ověřování střelných zbraní a střeliva ověřeny opakovaným kusovým ověřováním ze strany výrobce.",
-    "je bezpečná pro použiti ke střelbě, neboť písmenem „X“ je označena aktuálně platná zkušební značka podle zákona o ověřování střelných zbraní a střeliva; zkušební značky, které nejsou takto označeny jako aktuálně platné, se považují za neúčinné."
+    "je bezpečná pro použití ke střelbě, neboť písmenem „X“ je označena aktuálně platná zkušební značka podle zákona o ověřování střelných zbraní a střeliva; zkušební značky, které nejsou takto označeny jako aktuálně platné, se považují za neúčinné."
    ],
    "a": 0,
    "e": "Písmeno X vyražené přes dřívější zkušební značky znamená, že zbraň při ověřování neobstála, nesplňuje technické požadavky a dřívější zkušební značky tím byly zrušeny; zbraň tedy nelze považovat za platně ověřenou. Odpověď B tvrdí opak a vymýšlí opakované ověřování výrobcem. Odpověď C vymýšlí, že X označuje aktuálně platnou značku a ostatní značky jsou neúčinné; takový systém neexistuje.",
@@ -8759,7 +8759,7 @@
    "o": [
     "osvědčují, že předmětná zbraň splňuje stanovené technické požadavky podle zákona o ověřování zbraní a střeliva",
     "osvědčují, že předmětná zbraň obstála při sportovně-střelecké soutěži.",
-    "osvědčují, že předmětnou zbraň lze bez dalších administrativních povinnosti vyvést do kteréhokoli státu mimo Evropskou unii, a to do 2 let ode dne vyznačení zkušební značky."
+    "osvědčují, že předmětnou zbraň lze bez dalších administrativních povinností vyvést do kteréhokoli státu mimo Evropskou unii, a to do 2 let ode dne vyznačení zkušební značky."
    ],
    "a": 0,
    "e": "Zkušební značky na zbrani osvědčují, že zbraň prošla ověřením a splňuje technické požadavky podle zákona o ověřování střelných zbraní a střeliva, zejména že vydržela zkušební tlakovou střelbu. Odpověď B zaměňuje zkušební značku se sportovním úspěchem. Odpověď C vymýšlí vývozní oprávnění s lhůtou 2 let; vývoz se řídí jinými předpisy a zkušební značka s ním nesouvisí.",
@@ -8799,9 +8799,9 @@
    "t": 3,
    "q": "Kdo bez povolení vyrobí, sobě nebo jinému opatří nebo přechovává střelnou zbraň nebo její hlavní části, tlumič hluku výstřelu, munici anebo ve větším množství střelivo nebo polotovary hlavních částí zbraně, anebo kdo padělá, pozmění, zahlazuje nebo odstraňuje jedinečné označení střelné zbraně, které umožňuje její identifikaci, se:",
    "o": [
-    "dopusti přestupku podle zákona o kontrole obchodu s výrobky, jejichž držení se v České republice omezuje z bezpečnostních důvodů.",
+    "dopustí přestupku podle zákona o kontrole obchodu s výrobky, jejichž držení se v České republice omezuje z bezpečnostních důvodů.",
     "dopustí trestného činu nedovoleného ozbrojování.",
-    "se dopusti disciplinárního deliktu proti etickému kodexu držitelů oprávnění nakládat se zbraněmi; tento disciplinární delikt projednává oborová rada jmenovaná ministrem vnitra a může uložit sankci v podobě povinnosti věnování určené částky na charitativní nebo obdobné obecně prospěšné účely a povinnosti věnovat předmětnou zbraň nebo střelivo muzejní instituci, která se danou problematikou zabývá, přičemž pokud není určena jiná muzejní instituce, plati, že zbraň a střelivo připadají Muzeu Policie České republiky."
+    "se dopustí disciplinárního deliktu proti etickému kodexu držitelů oprávnění nakládat se zbraněmi; tento disciplinární delikt projednává oborová rada jmenovaná ministrem vnitra a může uložit sankci v podobě povinnosti věnování určené částky na charitativní nebo obdobné obecně prospěšné účely a povinnosti věnovat předmětnou zbraň nebo střelivo muzejní instituci, která se danou problematikou zabývá, přičemž pokud není určena jiná muzejní instituce, platí, že zbraň a střelivo připadají Muzeu Policie České republiky."
    ],
    "a": 1,
    "e": "Popsané jednání, tedy výroba, opatření nebo přechovávání zbraně, hlavních částí, tlumiče, munice nebo většího množství střeliva bez povolení a padělání či odstraňování výrobního čísla, je trestným činem nedovoleného ozbrojování podle § 279 trestního zákoníku. Odpověď A je nesprávná, protože zákon č. 228/2005 Sb. upravuje obchodní povolení, ne nelegální držení. Odpověď C vymýšlí etický kodex, oborovou radu a muzejní sankce, nic takového neexistuje.",
@@ -8813,8 +8813,8 @@
    "t": 3,
    "q": "Kdo podstatně ohrozí obecný zájem tím, že poruší zákaz, omezení nebo jinou důležitou povinnost stanovenou pro dovoz, vývoz nebo průvoz zbraně, munice nebo většího množství střeliva, se:",
    "o": [
-    "dopusti přestupku podle zákona o zbraních.",
-    "dopusti platebního deliktu podle daňového řádu.",
+    "dopustí přestupku podle zákona o zbraních.",
+    "dopustí platebního deliktu podle daňového řádu.",
     "dopustí trestného činu podle § 261 trestního zákoníku."
    ],
    "a": 2,
@@ -8841,7 +8841,7 @@
    "t": 3,
    "q": "V trestním zákoníku je o krajní nouzi stanoveno, že jde o:",
    "o": [
-    "čin jinak trestný, kterým někdo odvrací mimořádně důrazný útok směřovaný vůči většímu množství občanů, kteří jsou chráněni timto zákoníkem, není trestným činem, pokud tak rozhodne soud na návrh Ministerstva spravedlnosti; nejde o krajní nouzi, jestliže bylo možno tento útok odvrátit jinými prostředky.",
+    "čin jinak trestný, kterým někdo odvrací mimořádně důrazný útok směřovaný vůči většímu množství občanů, kteří jsou chráněni tímto zákoníkem, není trestným činem, pokud tak rozhodne soud na návrh Ministerstva spravedlnosti; nejde o krajní nouzi, jestliže bylo možno tento útok odvrátit jinými prostředky.",
     "čin jinak trestný, kterým někdo odvrací nebezpečí přímo hrozící zájmu chráněnému trestním zákonem, není trestným činem; nejde o krajní nouzi, jestliže bylo možno toto nebezpečí za daných okolností odvrátit jinak anebo způsobený následek je zřejmě stejně závažný nebo ještě závažnější než ten, který hrozil, anebo byl ten, komu nebezpečí hrozilo, povinen je snášet.",
     "čin jinak trestný, kterým někdo zabraňuje útočníkovi v páchání trestného nebo jiného činu, který je uveden v trestním zákoníku, není trestným činem; jde o krajní nouzi, i jestliže bylo možno pachateli v páchání činu zabránit jiným způsobem."
    ],
@@ -8911,9 +8911,9 @@
    "t": 3,
    "q": "V trestním zákoníku je o nutné obraně stanoveno, že jde o:",
    "o": [
-    "čin jinak trestný, kterým někdo v sebeobraně odvrací napadení nebezpečným útočníkem, a to za použiti střelné zbraně, není trestným činem, pokud byla střelná zbraň držena v souladu se zákonem o zbraních a pokud její držitel před jejím použitim opakovaně vyzval osobu útočníka, aby upustil od protiprávního jednání; o nutnou obranu jde i tehdy, byla-li obrana zcela zjevně nepřiměřená útoku.",
+    "čin jinak trestný, kterým někdo v sebeobraně odvrací napadení nebezpečným útočníkem, a to za použití střelné zbraně, není trestným činem, pokud byla střelná zbraň držena v souladu se zákonem o zbraních a pokud její držitel před jejím použitím opakovaně vyzval osobu útočníka, aby upustil od protiprávního jednání; o nutnou obranu jde i tehdy, byla-li obrana zcela zjevně nepřiměřená útoku.",
     "čin jinak trestný, kterým někdo odvrací přímo hrozící nebo trvající útok na zájem chráněný trestním zákonem, není trestným činem; nejde o nutnou obranu, byla-li obrana zcela zjevně nepřiměřená způsobu útoku.",
-    "čin jinak trestný, kterým někdo odvrací nebezpečí přímo hrozící zájmu chráněnému trestním zákonem, není trestným činem; nejde o nutnou obranu, jestliže bylo možno toto nebezpečí za daných okolnosti odvrátit jinak anebo způsobený následek je zřejmě stejně závažný nebo ještě závažnější než ten, který hrozil, anebo byl ten, komu nebezpečí hrozilo, povinen je snášet."
+    "čin jinak trestný, kterým někdo odvrací nebezpečí přímo hrozící zájmu chráněnému trestním zákonem, není trestným činem; nejde o nutnou obranu, jestliže bylo možno toto nebezpečí za daných okolností odvrátit jinak anebo způsobený následek je zřejmě stejně závažný nebo ještě závažnější než ten, který hrozil, anebo byl ten, komu nebezpečí hrozilo, povinen je snášet."
    ],
    "a": 1,
    "e": "Odpověď B je doslovné znění zákona: nutná obrana odvrací přímo hrozící nebo trvající útok na zájem chráněný trestním zákonem a vylučuje ji jen obrana zcela zjevně nepřiměřená způsobu útoku. Odpověď A je smyšlená, zákon nevyžaduje legální držení zbraně ani opakovanou výzvu a zcela zjevně nepřiměřená obrana nutnou obranou není. Odpověď C popisuje krajní nouzi (nebezpečí, subsidiarita, poměr následků), nikoli nutnou obranu.",
@@ -8941,7 +8941,7 @@
    "o": [
     "je povinen vyzvat osobu, proti které má být zbraň použita, aby upustila od protiprávního jednání s výstrahou, že bude použito zbraně; od výzvy s výstrahou může upustit jen v případě, že je ohrožen jeho život nebo zdraví anebo je-li ohrožen život nebo zdraví jiné osoby.",
     "není povinen vyzvat osobu, proti které má být zbraň použita, aby upustila od protiprávního jednání.",
-    "je povinen za všech okolnosti vyzvat osobu, proti které má být zbraň použita, aby upustila od protiprávního jednání s výstrahou, že bude použito zbraně; střelnou zbraň obránce nesmí nikdy použít vůči zjevně těhotné ženě, osobě zjevně vysokého věku nebo osobě, která zjevně nerozuměla výstraze z důvodu neznalosti jazyka nebo postižení sluchu."
+    "je povinen za všech okolností vyzvat osobu, proti které má být zbraň použita, aby upustila od protiprávního jednání s výstrahou, že bude použito zbraně; střelnou zbraň obránce nesmí nikdy použít vůči zjevně těhotné ženě, osobě zjevně vysokého věku nebo osobě, která zjevně nerozuměla výstraze z důvodu neznalosti jazyka nebo postižení sluchu."
    ],
    "a": 1,
    "e": "Trestní zákoník v nutné obraně žádnou výzvu ani výstrahu nevyžaduje; obránce smí útok odvracet ihned, protože útok hrozí přímo nebo trvá. Odpovědi A a C přenášejí povinnost výzvy s výstrahou, kterou má Policie ČR před použitím donucovacích prostředků a zbraně, na soukromou osobu, což zákon nečiní. Odpověď C navíc přidává smyšlené kategorie osob, proti kterým by zbraň nešla nikdy použít.",
@@ -8982,7 +8982,7 @@
    "q": "Jednáním v nutné obraně podle trestního zákoníku někdo odvrací přímo hrozící nebo trvající útok na zájem chráněný trestním zákonem; ohrožení těchto zájmů může být způsobeno:",
    "o": [
     "pouze protiprávním jednáním fyzické osoby vedené zlým úmyslem; přitom může jít i o jednání, které je samo nutnou obranou nebo krajní nouzí, v nichž jedná útočník, a v takovém případě je pak zásadní vzájemné porovnání přiměřenosti jednání útočníka a napadeného.",
-    "pouze opomenutim fyzické osoby.",
+    "pouze opomenutím fyzické osoby.",
     "protiprávním jednáním fyzické osoby, může být způsobeno i opomenutím fyzické osoby, pokud je toto opomenutí také protiprávní."
    ],
    "a": 2,
@@ -9038,8 +9038,8 @@
    "q": "V případě, že si osoba připraví na obranu proti hrozícímu a očekávánému útoku zbraň:",
    "o": [
     "splňuje podmínky nutné obrany, pokud tato osoba použije zbraň až v okamžiku, kdy útok skutečně nastane a jsou splněny další podmínky podle trestního zákoníku.",
-    "nesplňuje podmínky nutné obrany, jelikož timto jednáním dává osoba zjevně najevo svůj úmysl způsobit újmu na zdraví nebo životě, případně i na majetku a na jiných hodnotách chráněných trestním zákonem.",
-    "splňuje podmínky nutné obrany, jelikož zbraň je možno preventivně použít i v očekávání domnělého útoku; obránce však nesmí slovně hrozit použitim zbraně v nutné obraně osobám, které považuje za útočníky, neboť takový postup trestní zákoník považuje za kvalifikovanou provokaci."
+    "nesplňuje podmínky nutné obrany, jelikož tímto jednáním dává osoba zjevně najevo svůj úmysl způsobit újmu na zdraví nebo životě, případně i na majetku a na jiných hodnotách chráněných trestním zákonem.",
+    "splňuje podmínky nutné obrany, jelikož zbraň je možno preventivně použít i v očekávání domnělého útoku; obránce však nesmí slovně hrozit použitím zbraně v nutné obraně osobám, které považuje za útočníky, neboť takový postup trestní zákoník považuje za kvalifikovanou provokaci."
    ],
    "a": 0,
    "e": "Příprava prostředku k obraně (např. vzetí zbraně do ruky) sama o sobě nutnou obranu nevylučuje; rozhodující je, že zbraň je použita až proti přímo hrozícímu nebo trvajícímu útoku. Odpověď B nesprávně dovozuje z pouhé přípravy útočný úmysl. Odpověď C je nesprávná, protože preventivní použití zbraně proti pouze domnělému útoku nutnou obranou není a trestní zákoník pojem „kvalifikovaná provokace“ nezná.",
@@ -11264,7 +11264,7 @@
    "o": [
     "chladíme popálené místo pod tekoucí vodou (15–20 minut), ne ledem. Sundáme šperky kvůli otoku. Po zchlazení sterilně překryjeme.",
     "na popáleninu ihned přikládáme led nebo studený obklad z mrazáku, aby se rychle ochladila.",
-    "postižené místo potřeme masti nebo olejem a zavážeme obvazem, aby se rána nezanítila."
+    "postižené místo potřeme mastí nebo olejem a zavážeme obvazem, aby se rána nezanítila."
    ],
    "a": 0,
    "e": "Malou popáleninu chladíme tekoucí vlažnou až chladnou vodou 15 až 20 minut, sundáme prstýnky a hodinky před vznikem otoku a po zchlazení ránu sterilně kryjeme. Led (odpověď B) způsobí omrzlinu poškozené kůže a prohloubí poranění. Masti a oleje (odpověď C) drží teplo v tkáni, brání chlazení a znesnadňují ošetření v nemocnici.",
@@ -11346,7 +11346,7 @@
    "t": 5,
    "q": "Při dýchání z plic do plic:",
    "o": [
-    "po každém stlačení hrudníku uděláme jeden vdech, aby měl postižený dostatek vzduchu. Čím častěji budeme dýchat, tim lépe.",
+    "po každém stlačení hrudníku uděláme jeden vdech, aby měl postižený dostatek vzduchu. Čím častěji budeme dýchat, tím lépe.",
     "pokud provádíme dýchání z úst do úst, střídáme 30 stlačení hrudníku a 2 vdechy. Vdechujeme tolik, aby se viditelně zvedl hrudník. Před zahájením vždy napřed voláme 155 a začínáme 30 kompresemi. Pokračujeme bez přerušení, v pravidelném rytmu.",
     "při resuscitaci nejprve provedeme 2 vdechy a teprve poté začneme se stlačováním hrudníku. Tento postup opakujeme stále dokola v poměru 2 vdechy ku 30 stlačením."
    ],
@@ -11360,7 +11360,7 @@
    "t": 5,
    "q": "Resuscitaci provádíme:",
    "o": [
-    "stlačujeme hrudník měkkou části dlaně a držíme prsty rozevřené, aby bylo stlačování šetrnější. Hrudník stlačujeme jen do hloubky asi 3-4 cm, abychom neporanili žebra. Pokud se postižený po dvou minutách neprobere, voláme 155.",
+    "stlačujeme hrudník měkkou částí dlaně a držíme prsty rozevřené, aby bylo stlačování šetrnější. Hrudník stlačujeme jen do hloubky asi 3-4 cm, abychom neporanili žebra. Pokud se postižený po dvou minutách neprobere, voláme 155.",
     "resuscitaci začneme stlačováním hrudníku na tvrdém podkladu. Položíme hranou dlaně (heel of hand) jedné ruky na dolní polovinu hrudní kosti (střed hrudníku), druhou ruku položíme na první. Stlačujeme 100–120× za minutu do hloubky 5–6 cm (cca 1/3 hrudní stěny). Před zahájením vždy voláme 155.",
     "při resuscitaci stlačujeme hrudník volně podle citu – pomezí oblasti hrudníku a břicha nebo tam, kde to vypadá nejměkčí. Ruce nemusíme pokládat přesně – stačí, když tlačíme jednou dlaní. Pokud jsme unavení, můžeme si po chvíli odpočinout, srdce chvíli vydrží bez pomoci."
    ],
@@ -11375,7 +11375,7 @@
    "q": "Kdy lze manipulovat s postiženým, u kterého máme podezření na poranění páteře:",
    "o": [
     "zjistíme-li, že postižený nedýchá normálně, musíme ihned zahájit resuscitaci. V takovém případě je nutné postiženého šetrně uložit na záda na tvrdou podložku, i když máme podezření na poranění páteře. Zástava dechu je okamžitě život ohrožující stav, zatímco poranění páteře je v tuto chvíli pouze podezření – prioritou je vždy záchrana života.",
-    "i když postižený nedýchá, nesmíme s ním hýbat, pokud máme podezření na poranění páteře. Každý pohyb by mohl způsobit ochrnuti nebo smrt. Počkáme na příjezd záchranářů, kteří mají vybavení k bezpečnému přemístění.",
+    "i když postižený nedýchá, nesmíme s ním hýbat, pokud máme podezření na poranění páteře. Každý pohyb by mohl způsobit ochrnutí nebo smrt. Počkáme na příjezd záchranářů, kteří mají vybavení k bezpečnému přemístění.",
     "při podezření na poranění páteře volíme stabilizovanou polohu, která zajišťuje průchodnost dýchacích cest a zároveň minimalizuje riziko sekundárního poranění míchy. V případě bezvědomí se proto doporučuje postiženého ponechat v této poloze až do příjezdu odborné pomoci, abychom zabránili zbytečné manipulaci."
    ],
    "a": 0,
@@ -11418,7 +11418,7 @@
    "o": [
     "poloha na boku, používaná u člověka v bezvědomí, který dýchá normálně. Zajišťuje samostatný záklon hlavy a umožňuje odtok zvratků, krve nebo slin z úst, čímž snižuje riziko vdechnutí. Spodní ruka je natažená před tělo, horní ruka podepírá hlavu, horní noha je pokrčená a zajišťuje stabilitu těla. Tato poloha se používá, pokud je zachránce sám a musí od postiženého odejít, nebo hrozí vdechnutí tekutin.",
     "určena pro osoby v bezvědomí, bez ohledu na to, zda dýchají či nikoli. Je důležité co nejrychleji uložit postiženého na bok, aby se nezadusil například zvratky nebo slinami, a pak případně zkontrolovat dýchání.",
-    "vhodná i u při vědomí postiženého, protože napomáhá prohloubení dýchání, uvolňuje bránici a stabilizuje trup. Může být využita jako klidová poloha u osob s dušnosti, slabosti nebo po úrazech, pokud není podezření na poranění páteře. Tato poloha je přirozená, nenásilná a zároveň zabraňuje komplikacím, jako je vdechnuti tekutin nebo kolaps do bezvědomí."
+    "vhodná i u při vědomí postiženého, protože napomáhá prohloubení dýchání, uvolňuje bránici a stabilizuje trup. Může být využita jako klidová poloha u osob s dušností, slabostí nebo po úrazech, pokud není podezření na poranění páteře. Tato poloha je přirozená, nenásilná a zároveň zabraňuje komplikacím, jako je vdechnutí tekutin nebo kolaps do bezvědomí."
    ],
    "a": 0,
    "e": "Zotavovací (stabilizovaná) poloha je poloha na boku pro postiženého v bezvědomí, který normálně dýchá; udrží záklon hlavy a nechá vytéct zvratky nebo krev z úst; používá se zejména, když zachránce musí odejít nebo hrozí vdechnutí. Odpověď B je nebezpečná, nedýchajícího postiženého na bok neotáčíme, ten potřebuje resuscitaci. Odpověď C je vymyšlená, poloha není určena pro osoby při vědomí a nepomáhá dýchání ani bránici.",
@@ -11459,7 +11459,7 @@
    "q": "Při podezření na vnitřní poranění břicha, kdy je postižený při vědomí:",
    "o": [
     "při podezření na vnitřní poranění břicha posadíme postiženého do vzpřímené polohy, aby se mu lépe dýchalo, a na oblast břicha přiložíme led nebo studený obklad, který pomůže omezit vnitřní krvácení a zmírnit bolest. Tato opatření snižují riziko šoku a pomáhají udržet stabilní stav. Voláme 155.",
-    "při podezření na vnitřní poranění břicha uložíme postiženého na bok do zotavovací polohy, aby v případě ztráty vědomí nedošlo k vdechnuti zvratků. Hlavní je, aby neležel na zádech, protože v této poloze by mohlo dojít k útlaku vnitřních orgánů.",
+    "při podezření na vnitřní poranění břicha uložíme postiženého na bok do zotavovací polohy, aby v případě ztráty vědomí nedošlo k vdechnutí zvratků. Hlavní je, aby neležel na zádech, protože v této poloze by mohlo dojít k útlaku vnitřních orgánů.",
     "voláme 155. Uložíme postiženého do polosedu či do polohy, která je postiženému příjemná (leh na zádech, na boku). Nehýbeme s ním zbytečně. Komunikujeme s postiženým a kontrolujeme jeho stav do příjezdu záchranné služby."
    ],
    "a": 2,
@@ -11530,7 +11530,7 @@
    "o": [
     "voláme 155, usadíme postiženého do polosedu, ránu ničím nepřikrýváme, necháváme zcela nezakrytou s ponechanou komunikací s okolním prostředím. V případě, že rána masivně krvácí, je třeba krvácení zastavit přímým tlakem v ráně a jen v případě nezbytnosti lze použít speciální krytí (prodyšný nebo vybavený chlopní).",
     "na ránu přiložíme neprodyšný obvaz, poraněného uložíme na záda.",
-    "na ránu přiložíme neprodyšný obvaz, poraněného uložíme do polohy na bok, poraněnou stranou nahoru. Zajistime dostatek tekutin, aby u zraněného nenastal šok."
+    "na ránu přiložíme neprodyšný obvaz, poraněného uložíme do polohy na bok, poraněnou stranou nahoru. Zajistíme dostatek tekutin, aby u zraněného nenastal šok."
    ],
    "a": 0,
    "e": "Střelná rána hrudníku při vědomí: volat 155, polosed (usnadňuje dýchání), ránu nechat nezakrytou, aby se vzduch mohl z hrudníku uvolňovat; masivní krvácení stlačit přímo a speciální krytí (prodyšné nebo s chlopní) jen v nezbytném případě. Neprodyšný obvaz (odpovědi B a C) může uzavřít vzduch v hrudníku a vyvolat tenzní pneumotorax; leh na záda zhoršuje dýchání a tekutiny se zraněnému nepodávají.",
@@ -11557,7 +11557,7 @@
    "q": "Při poskytování první pomoci je u postiženého v bezvědomí nejdříve nutné:",
    "o": [
     "zastavit masivní krvácení, následně zaklonit hlavu pro uvolnění dýchacích cest, zkontrolovat dýchání a v případě, že postižený nedýchá normálně, zahájit resuscitaci.",
-    "prohledáním kapes postiženého zjistit, jestli u sebe dotyčný má doklad o možných chronických zdravotních potižích.",
+    "prohledáním kapes postiženého zjistit, jestli u sebe dotyčný má doklad o možných chronických zdravotních potížích.",
     "hlasitým voláním o pomoc přivolat další osobu, která nám bude pomáhat při poskytování první pomoci."
    ],
    "a": 0,
@@ -11642,7 +11642,7 @@
    "o": [
     "Není. Laik by měl provádět dýchání z plic do plic, pokud to umí a neohrožuje ho to na životě a zdraví.",
     "Ano, je.",
-    "Je povinná pouze u osob zjevně vyššího věku a malých děti."
+    "Je povinná pouze u osob zjevně vyššího věku a malých dětí."
    ],
    "a": 0,
    "e": "Laická resuscitace spočívá především ve stlačování hrudníku; dýchání z plic do plic laik provádí, jen pokud to umí a neohrožuje ho to (riziko nákazy, zvratky). Odpověď B (povinné) neodpovídá současným doporučením. Odpověď C vymýšlí povinnost u starších osob a malých dětí; u dětí se vdechy doporučují, ale ani tam nejde o povinnost laika.",
@@ -11710,9 +11710,9 @@
    "t": 5,
    "q": "Kdy zahajujeme resuscitaci u postiženého, který je v bezvědomí?",
    "o": [
-    "Pokud postižený nereaguje na opakované bolestivé podněty např. štipání, údery konečky prstů do žeber, zatahání za vlasy okolo uší, poplácání dlaní po tváři apod.",
+    "Pokud postižený nereaguje na opakované bolestivé podněty např. štípání, údery konečky prstů do žeber, zatahání za vlasy okolo uší, poplácání dlaní po tváři apod.",
     "V případě, že jsme uvolnili dýchací cesty záklonem hlavy a postižený nedýchá normálně, zahájíme resuscitaci. \"Nedýchá normálně\" znamená: při záklonu hlavy nedýchá vůbec, chrčí či lape po dechu.",
-    "Pokud postižený po uložení na záda a zvednuti nohou do výšky ani po dvou minutách nenabyde vědomí."
+    "Pokud postižený po uložení na záda a zvednutí nohou do výšky ani po dvou minutách nenabyde vědomí."
    ],
    "a": 1,
    "e": "Resuscitaci zahájíme, když po záklonu hlavy postižený nedýchá normálně, tedy nedýchá vůbec, chrčí nebo lape po dechu (lapavé dechy nejsou dýchání). Bolestivé podněty (odpověď A) nic neřeší a zdržují. Zvedání nohou a čekání dvě minuty (odpověď C) je ztráta času, při zástavě každá minuta snižuje šanci na přežití.",
@@ -11782,7 +11782,7 @@
    "o": [
     "U postiženého, který je resuscitován, je-li v dosahu a nezdržuje to zachránce od provádění resuscitace (zpravidla tak musí být na místě více zachránců).",
     "V případech, kdy zachránci dochází při resuscitaci síly, aby získal čas pro jejich načerpání.",
-    "Při krátkém bezvědomí (mdlobě) k rychlejšímu přivedení postiženého k vědomí. Elektrický výboj postiženého výrazně štipne, čímž mu dá bolestivý podnět."
+    "Při krátkém bezvědomí (mdlobě) k rychlejšímu přivedení postiženého k vědomí. Elektrický výboj postiženého výrazně štípne, čímž mu dá bolestivý podnět."
    ],
    "a": 0,
    "e": "AED se používá při resuscitaci, pokud je dostupný a jeho přinesení nezdrží komprese (ideálně ho přinese druhý zachránce); přístroj sám analyzuje rytmus a výbojem může obnovit účinnou činnost srdce. Odpověď B je nesmysl, AED nenahrazuje komprese a nemá sloužit k odpočinku. Odpověď C je nesmysl, při mdlobě se AED nepoužívá a výboj neslouží jako bolestivý podnět.",
