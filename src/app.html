@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1ea">
+<meta name="description" content="Všech 837 otázek ke zkoušce na zbrojní oprávnění 2026. Zdarma, bez registrace, funguje offline.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Zbroják">
+<meta property="og:title" content="Zbroják – testy na zbrojní oprávnění 2026">
+<meta property="og:description" content="Všech 837 otázek, ostrý test i procvičování. Zdarma a offline.">
+<meta property="og:image" content="https://zitek600-jpg.github.io/zbrojak/icon-512.png">
+<title>Zbroják – testy</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:light;--bg:#f4f1ea;--card:#fffdf8;--ink:#1d2320;--muted:#5f665f;--line:#ddd7c9;--brand:#1f3a2e;--onbrand:#fff;--sel:#e4ece4;--ok:#1a6e3f;--okbg:#e3f3e8;--bad:#b3261e;--badbg:#fbe5e3;--focus:#b8720a}
+[data-theme=dark]{color-scheme:dark;--bg:#141815;--card:#1c211e;--ink:#e8ebe7;--muted:#a3aba5;--line:#353d37;--brand:#8cc7a5;--onbrand:#0f1411;--sel:#26352c;--ok:#6fd39a;--okbg:#173325;--bad:#ff8a80;--badbg:#3a1d1b;--focus:#f0b44c}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+html[data-size="2"]{font-size:19px} html[data-size="3"]{font-size:25px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:break-word}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:env(safe-area-inset-top) 0 0}
+header>div{max-width:46rem;margin:0 auto;display:flex;align-items:center;gap:.6rem;min-height:3.4rem;padding:.3rem 1rem}
+h1{font-size:1.1rem;margin:0;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h2{font-size:1rem;margin:1.4rem 0 .6rem}
+#back{background:none;border:0;color:var(--brand);min-height:2.8rem;padding:0 .5rem 0 0;font-weight:600}
+main{max-width:46rem;margin:0 auto;padding:1rem 1rem calc(1.5rem + env(safe-area-inset-bottom));outline:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:1rem;margin-bottom:.75rem}
+.card>:first-child{margin-top:0}.card>:last-child{margin-bottom:0}
+.btn{display:flex;align-items:center;gap:.9rem;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:.9rem;padding:.85rem 1rem;margin-bottom:.65rem;min-height:3.2rem}
+.btn>span{flex:1;min-width:0}.btn b{display:block;font-size:1.05rem}.btn small{color:var(--muted);font-size:.87rem}
+.btn svg{width:1.5rem;height:1.5rem;flex:none;color:var(--brand)}
+.btn:disabled{opacity:.5;cursor:default}
+.primary{background:var(--brand)!important;color:var(--onbrand)!important;border-color:var(--brand)!important}
+.primary small,.primary svg{color:inherit}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:0 .65rem}
+@media(max-width:21rem){.tiles{grid-template-columns:1fr}}
+.meta{display:flex;align-items:center;gap:.5rem;color:var(--muted);font-size:.87rem}.meta span{flex:1}
+.star{border:0;background:none;width:2.8rem;height:2.8rem;margin:-.4rem -.6rem -.4rem 0;padding:.6rem;color:var(--muted)}
+.star svg{width:100%;height:100%;display:block}.star[aria-pressed=true]{color:var(--focus)}.star[aria-pressed=true] svg{fill:currentColor}
+.q{font-size:1.15rem;font-weight:600;margin:.4rem 0 .9rem}
+.pic{display:block;border:1px solid var(--line);background:#fff;border-radius:.6rem;padding:.4rem;margin:0 0 .9rem;max-width:100%}
+.pic img{display:block;max-width:100%;height:auto}
+.opt{display:flex;gap:.7rem;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:.8rem;padding:.75rem .9rem;margin-bottom:.6rem;min-height:3rem}
+.opt b{color:var(--muted);min-width:1.2rem}
+.opt.sel{border-color:var(--brand);background:var(--sel)}.opt.ok{border-color:var(--ok);background:var(--okbg)}.opt.bad{border-color:var(--bad);background:var(--badbg)}
+.opt.ok b,.pass{color:var(--ok)}.opt.bad b,.fail{color:var(--bad)}.opt:disabled{cursor:default;color:inherit}
+.acts{position:sticky;bottom:0;z-index:4;display:flex;gap:.6rem;background:var(--bg);padding:.6rem 0 calc(.6rem + env(safe-area-inset-bottom));margin-top:.2rem}
+.acts button,.b2{flex:1;min-height:3.1rem;padding:.5rem .8rem;border-radius:.8rem;border:1px solid var(--line);background:var(--card);font-weight:600}
+.acts button:disabled{opacity:.45;cursor:default}
+.bar{display:flex;height:.5rem;background:var(--line);border-radius:9px;overflow:hidden;margin:.6rem 0}
+.bar i{background:var(--ok)}.bar i+i{background:var(--bad)}
+.muted{color:var(--muted)}.note{font-size:.87rem;color:var(--muted)}
+.big{font-size:2.8rem;font-weight:800;line-height:1.1;margin:.2rem 0}
+.verdict{font-weight:700;font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:.3rem;margin:.8rem 0}
+.grid button{aspect-ratio:1;min-height:1.9rem;border-radius:.45rem;border:1px solid var(--line);background:var(--card);font-size:.8rem;padding:0}
+.grid .a{background:var(--brand);color:var(--onbrand)}.grid .c{outline:3px solid var(--focus);outline-offset:1px}
+.timer{font-variant-numeric:tabular-nums;font-weight:700}.timer.low{color:var(--bad)}
+input[type=search]{width:100%;padding:.75rem .9rem;border-radius:.8rem;border:1px solid var(--line);background:var(--card);margin-bottom:.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin:.2rem 0 .8rem}
+.chips button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:.45rem .85rem;min-height:2.6rem;font-size:.92rem}
+.chips [aria-pressed=true]{background:var(--brand);color:var(--onbrand);border-color:var(--brand)}
+details{border-bottom:1px solid var(--line)}details:last-child{border:0}
+summary{padding:.8rem 0;cursor:pointer}details>div{padding:0 0 1rem}
+.why p{margin:0 0 .7rem}.why summary{font-weight:600;padding:.6rem 0}
+.ans{margin:.3rem 0}
+.stat{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line)}.stat:last-child{border:0}
+ol,ul{padding-left:1.4rem}li{margin:.35rem 0}
+a{color:var(--brand)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}main:focus-visible{outline:0}
+dialog{border:1px solid var(--line);border-radius:1rem;background:var(--card);color:var(--ink);width:90vw;width:min(34rem,calc(100vw - 2rem));max-height:85vh;overflow:auto;padding:1.2rem}
+dialog.wide{width:min(70rem,calc(100vw - 1rem))}dialog::backdrop{background:#0009}
+dialog img{width:100%;background:#fff;display:block}dialog p{white-space:pre-line}dialog h2{margin-top:0}
+.row{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}.row a{display:grid;place-items:center;text-decoration:none}
+#toast{position:fixed;left:50%;bottom:calc(5.5rem + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:.7rem 1rem;border-radius:.8rem;z-index:9;width:max-content;max-width:90vw}
+</style>
+<script>
+var S0={};try{S0=JSON.parse(localStorage.getItem('zbrojak_v1')||'{}').set||{}}catch(e){}
+function look(s){var t=s.theme||'auto',d=t=='dark'||t=='auto'&&matchMedia('(prefers-color-scheme: dark)').matches,h=document.documentElement;
+h.dataset.theme=d?'dark':'light';h.dataset.size=s.size||1;document.querySelector('meta[name=theme-color]').content=d?'#141815':'#f4f1ea'}
+look(S0);
+</script>
+</head>
+<body>
+<header><div><button id="back" hidden>‹ Zpět</button><h1 id="title">Zbroják</h1><span id="hdr"></span></div></header>
+<main id="app" tabindex="-1"></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
+const DATA = /*__DATA__*/null;
+const QS = DATA.questions, IMG = DATA.images, VERSION = '__VERSION__';
+const URL_APP = 'https://zitek600-jpg.github.io/zbrojak/';
+const TOPICS = {1:'Zákon o zbraních a střelivu', 2:'Prováděcí předpisy', 3:'Jiné právní předpisy', 4:'Nauka o zbraních a střelivu', 5:'Zdravotnické minimum'};
+const EXAM = {n:30, min:40, parts:[{name:'Právní předpisy', t:[1,2,3], n:17}, {name:'Nauka o zbraních', t:[4], n:10}, {name:'Zdravotnické minimum', t:[5], n:3}]};
+const LIC = {basic:{name:'Obecné', pass:26}, ext:{name:'Rozšířené', pass:28}};
+const DAY = 864e5, STEP = [0, 1, 3, 7, 16, 35]; // dny do dalšího opakování
+const byId = new Map(QS.map(q => [q.id, q]));
+
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)], app = $('#app'), dlg = $('#dlg');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const L = k => 'abc'[k] + ')';
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const plural = (n, a, b, c) => n + ' ' + (n === 1 ? a : n > 1 && n < 5 ? b : c);
+const otazek = n => plural(n, 'otázka', 'otázky', 'otázek');
+const ico = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const I = {
+  day: ico('<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/>'),
+  exam: ico('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/>'),
+  book: ico('<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>'),
+  bad: ico('<circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/>'),
+  star: ico('<path d="M12 3l2.8 5.8 6.2.9-4.5 4.4 1 6.3L12 17.4l-5.500 3 1-6.3L3 9.700l6.200-.9z"/>'),
+  find: ico('<circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/>'),
+  abc: ico('<path d="M4 6h16M4 12h16M4 18h10"/>'),
+  hand: ico('<path d="M9 11l3 3 8-9"/><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9"/>'),
+  stat: ico('<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'),
+  share: ico('<circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.700 10.500l6.600-4M8.700 13.500l6.600 4"/>'),
+  set: ico('<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'),
+  inst: ico('<path d="M12 3v12M7 10l5 5 5-5M4 20h16"/>'),
+  play: ico('<path d="M7 4l12 8-12 8z"/>')
+};
+
+/* ---------- uložená data ---------- */
+const KEY = 'zbrojak_v1', isTV = /TV|Tizen|Web0S|BRAVIA|AFT[A-Z]/.test(navigator.userAgent);
+function fix(s) { // doplní chybějící části, i u dat ze starší verze
+  s = s && typeof s === 'object' && !Array.isArray(s) ? s : {};
+  const st = {}, num = x => Number.isFinite(x) && x > 0 ? x : 0;
+  for (const [id, v] of Object.entries(s.st || {})) {
+    if (!byId.has(+id) || !v || typeof v !== 'object') continue;
+    const last = v.last ? 1 : 0;
+    st[id] = {c:num(v.c), w:num(v.w), last, b:Number.isInteger(v.b) && v.b >= 0 && v.b < STEP.length ? v.b : last, d:Number.isFinite(v.d) ? v.d : last ? Date.now() + (1 + id % 3) * DAY : 0};
+  }
+  const set = Object.assign({lic:'basic', theme:'auto', size:isTV ? 3 : 1, fresh:20, keep:!!s.keep}, s.set);
+  if (!LIC[set.lic]) set.lic = 'basic';
+  const ids = a => Array.isArray(a) && a.length > 0 && a.every(x => byId.has(x));
+  return {st, set, exams:(Array.isArray(s.exams) ? s.exams : []).filter(e => e && Number.isFinite(e.t) && Number.isFinite(e.s) && Number.isFinite(e.n)),
+    fav:(Array.isArray(s.fav) ? s.fav : []).filter(x => byId.has(x)),
+    day:s.day && s.day.k ? s.day : {k:'', n:0},
+    exam:s.exam && ids(s.exam.ids) && Array.isArray(s.exam.ans) && s.exam.end ? s.exam : null,
+    run:s.run && ids(s.run.ids) && s.run.i < s.run.ids.length ? s.run : null};
+}
+let store, saveWarned = false;
+try { store = fix(JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { store = fix({}); }
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(store)); }
+  catch (e) { if (!saveWarned) { saveWarned = true; toast('Pokrok se nedaří uložit. Není zapnuté anonymní okno nebo plná paměť?'); } }
+}
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate(); };
+function endOfDay() { const d = new Date(); d.setHours(23, 59, 59, 999); return +d; }
+function record(q, ok) {
+  const isNew = !store.st[q.id], s = store.st[q.id] || (store.st[q.id] = {c:0, w:0, last:0, b:0, d:0});
+  if (isNew) { if (store.day.k !== today()) store.day = {k:today(), n:0}; store.day.n++; }
+  const due = s.d <= endOfDay();
+  if (ok) { s.c++; if (due) { s.b = Math.min(STEP.length - 1, s.b + 1); s.d = endOfDay() + STEP[s.b] * DAY - DAY / 2; } }
+  else { s.w++; s.b = 0; s.d = 0; }
+  s.last = ok ? 1 : 0; save();
+}
+const wrongQs = () => QS.filter(q => store.st[q.id] && !store.st[q.id].last);
+const count = qs => { let ok = 0, bad = 0; for (const q of qs) { const s = store.st[q.id]; if (s) s.last ? ok++ : bad++; } return {ok, bad, fresh:qs.length - ok - bad}; };
+function daily() { // co je dnes na řadě: chyby a opakování + nové otázky v poměru jako u zkoušky
+  const due = QS.filter(q => store.st[q.id] && store.st[q.id].d <= endOfDay()).sort((a, b) => store.st[a.id].d - store.st[b.id].d);
+  const left = Math.max(0, store.set.fresh - (store.day.k === today() ? store.day.n : 0));
+  const pools = EXAM.parts.map(p => ({p, qs:shuffle(QS.filter(q => p.t.includes(q.t) && !store.st[q.id])), n:0})), fresh = [];
+  while (fresh.length < left) {
+    const c = pools.filter(x => x.qs.length).sort((a, b) => a.n / a.p.n - b.n / b.p.n)[0];
+    if (!c) break; fresh.push(c.qs.pop()); c.n++;
+  }
+  return {due, fresh};
+}
+
+/* ---------- obrazovky a tlačítko Zpět ---------- */
+let stack = [], timer = 0, keyMode = false, hot = null, locked = 0;
+const lock = () => { locked = Date.now() + 450; }; // ochrana proti dvojímu klepnutí
+const free = () => Date.now() > locked;
+function open(fn) { stack.push(fn); history.pushState({d:stack.length - 1}, ''); fn(); }
+function swap(fn) { stack[stack.length - 1] = fn; fn(); }
+function goHome() { stack.length > 1 ? history.go(1 - stack.length) : home(); }
+addEventListener('popstate', e => {
+  if (dlg.open) { dlg.close(); history.pushState({d:stack.length - 1}, ''); return; }
+  const d = e.state && e.state.d || 0;
+  if (stack[d]) stack.length = d + 1; else stack = [home];
+  stack[stack.length - 1]();
+});
+function screen(title, html, right = '') {
+  clearInterval(timer); hot = null;
+  $('#title').textContent = title; $('#back').hidden = stack.length < 2; $('#hdr').innerHTML = right;
+  app.innerHTML = html; scrollTo(0, 0);
+  const f = keyMode && (app.querySelector('.opt') || app.querySelector('.primary:not(:disabled)') || app.querySelector('button:not(:disabled),input')); (f || app).focus({preventScroll:true});
+}
+$('#back').onclick = () => history.back();
+const on = (sel, fn) => { const e = $(sel); if (e) e.onclick = fn; };
+const btn = (id, icon, name, sub, cls = '', dis = false) => `<button class="btn ${cls}" id="${id}" ${dis ? 'disabled' : ''}>${icon}<span><b>${name}</b><small>${sub}</small></span></button>`;
+function toast(t) { const e = $('#toast'); e.textContent = t; e.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => e.hidden = true, 4500); }
+function show(html, wide) { dlg.className = wide ? 'wide' : ''; dlg.innerHTML = html; dlg.showModal(); $$('#dlg [data-x]').forEach(b => b.onclick = () => dlg.close()); }
+dlg.onclick = e => { if (e.target === dlg) dlg.close(); };
+function ask(title, text, yes, fn) {
+  show(`<h2>${title}</h2><p>${text}</p><div class="row"><button class="b2" data-x>Zrušit</button><button class="b2 primary" id="yes">${yes}</button></div>`);
+  on('#yes', () => { dlg.close(); fn(); });
+}
+
+/* ---------- společné části otázky ---------- */
+const starBtn = q => { const f = store.fav.includes(q.id); return `<button class="star" data-star="${q.id}" aria-pressed="${f}" aria-label="Uložit otázku do vybraných">${I.star}</button>`; };
+const pic = q => q.i ? `<button class="pic" data-pic="${q.i}" aria-label="Zvětšit obrázek"><img src="${IMG[q.i]}" alt="Obrázek k otázce č. ${q.id}"></button>` : '';
+const head = q => `<div class="meta"><span>${TOPICS[q.t]} · č. ${q.id}</span>${starBtn(q)}</div><div class="q" id="qt">${esc(q.q)}</div>${pic(q)}`;
+const opts = (q, sel) => `<div role="radiogroup" aria-labelledby="qt">${q.o.map((o, k) => `<button class="opt ${sel === k ? 'sel' : ''}" role="radio" aria-checked="${sel === k}" data-k="${k}"><b>${L(k)}</b><span>${esc(o)}</span></button>`).join('')}</div>`;
+const mark = k => $$('.opt').forEach((b, i) => { b.classList.toggle('sel', i === k); b.setAttribute('aria-checked', i === k); });
+const rx = s => { try { return new RegExp(s, 'iu'); } catch (e) { return /$^/; } }; // starší prohlížeče
+const GL = DATA.glossary.map(g => ({...g, re:rx('(?:^|[^\\p{L}])(?:' + g.s.map(s => s.replace(/\\w/g, '[\\p{L}\\d]')).join('|') + ')')}));
+const terms = q => { const t = q.q + ' ' + q.o.join(' '); return GL.map((g, i) => [g, i]).filter(([g]) => g.re.test(t)).slice(0, 5); };
+const why = q => { const t = terms(q); return `<p>${esc(q.e)}</p><p><b>Zapamatuj si:</b> ${esc(q.h)}</p><p class="note">${esc(q.r)}</p>${t.length ? `<div class="chips">${t.map(([g, i]) => `<button data-term="${i}">${esc(g.t)}</button>`).join('')}</div>` : ''}`; };
+const full = (q, a) => `${pic(q)}${q.o.map((o, k) => `<div class="ans ${k === q.a ? 'pass' : k === a ? 'fail' : 'muted'}">${k === q.a ? '✓' : k === a ? '✗' : ''} ${L(k)} ${esc(o)}</div>`).join('')}${why(q)}`;
+const row = (q, a, open) => `<details data-q="${q.id}" ${a === undefined ? '' : `data-a="${a}"`} ${open ? 'open' : ''}><summary>${a === undefined ? '' : a === q.a ? '<b class="pass">✓</b> ' : '<b class="fail">✗</b> '}<span class="muted">${q.id}.</span> ${esc(q.q)}</summary></details>`;
+app.addEventListener('toggle', e => { // podrobnosti se vykreslí až po rozbalení
+  const d = e.target; if (!d.open || !d.dataset || !d.dataset.q || d.children.length > 1) return;
+  const q = byId.get(+d.dataset.q);
+  d.insertAdjacentHTML('beforeend', `<div><div class="meta"><span>${TOPICS[q.t]}</span>${starBtn(q)}</div>${full(q, d.dataset.a === undefined ? undefined : d.dataset.a === 'null' ? null : +d.dataset.a)}</div>`);
+}, true);
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-star],[data-pic],[data-term]'); if (!b) return;
+  if (b.dataset.star) { const id = +b.dataset.star, had = store.fav.includes(id); store.fav = had ? store.fav.filter(x => x !== id) : [...store.fav, id]; b.setAttribute('aria-pressed', !had); save(); }
+  else if (b.dataset.pic) show(`<img src="${IMG[b.dataset.pic]}" alt="Zvětšený obrázek"><div class="row"><button class="b2" data-x>Zavřít</button></div>`, true);
+  else { const g = DATA.glossary[b.dataset.term]; show(`<h2>${esc(g.t)}</h2><p>${esc(g.d)}</p><div class="row"><button class="b2" data-x>Zavřít</button></div>`); }
+});
+
+/* ---------- domů ---------- */
+let installEvt = null;
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent);
+function home() {
+  const c = count(QS), d = daily(), n = d.due.length + d.fresh.length, need = LIC[store.set.lic].pass, ex = store.exams.slice(-5);
+  const avg = ex.length ? (ex.reduce((s, e) => s + e.s / e.n * 30, 0) / ex.length) : 0;
+  const w = c.bad;
+  screen('Zbroják', `
+    <div class="card"><b>Umíš ${c.ok} z ${QS.length} otázek</b>
+      <div class="bar"><i style="width:${c.ok / QS.length * 100}%"></i><i style="width:${c.bad / QS.length * 100}%"></i></div>
+      <div class="note">${c.bad} s chybou · ${c.fresh} ještě neviděných${ex.length ? `<br>Průměr posledních testů: <b>${avg.toFixed(1).replace('.', ',')} z 30</b>, potřebuješ ${need}` : ''}</div></div>
+    ${store.exam ? btn('cExam', I.play, 'Pokračovat v ostrém testu', 'Čas mezitím běží dál', 'primary') : ''}
+    ${store.run ? btn('cRun', I.play, 'Pokračovat: ' + esc(store.run.name), `${otazek(store.run.ids.length - store.run.i)} do konce`) : ''}
+    ${btn('bDay', I.day, 'Dnešní dávka', n ? `${d.due.length} k opakování, ${d.fresh.length} nových` : 'Pro dnešek hotovo', store.exam || !n ? '' : 'primary', !n)}
+    <div class="tiles">
+    ${btn('bExam', I.exam, 'Ostrý test', `30 otázek, 40 minut, potřebuješ ${need}`)}
+    ${btn('bPrac', I.book, 'Procvičovat podle témat', 'Vyber si oblast')}
+    ${btn('bBad', I.bad, 'Opravit chyby', w ? otazek(w) : 'Zatím žádné', '', !w)}
+    ${btn('bFav', I.star, 'Vybrané otázky', store.fav.length ? otazek(store.fav.length) : 'Přidáš je hvězdičkou u otázky', '', !store.fav.length)}
+    ${btn('bFind', I.find, 'Hledat v otázkách', 'Všechny otázky s odpověďmi')}
+    ${btn('bGl', I.abc, 'Slovníček', plural(DATA.glossary.length, 'pojem', 'pojmy', 'pojmů'))}
+    ${btn('bPr', I.hand, 'Praktická část', 'Postupy u zkoušky krok za krokem')}
+    ${btn('bStat', I.stat, 'Výsledky', 'Testy a úspěšnost podle témat')}
+    ${btn('bShare', I.share, 'Sdílet aplikaci', 'WhatsApp a další')}
+    ${btn('bSet', I.set, 'Nastavení', 'Oprávnění, velikost písma, záloha')}
+    ${!standalone() && (installEvt || isIOS) && location.protocol !== 'file:' ? btn('bInst', I.inst, 'Nainstalovat na plochu', 'Otevře se jako aplikace i offline') : ''}
+    </div>`);
+  on('#cExam', () => open(exam)); on('#cRun', () => open(run));
+  on('#bDay', () => start('Dnešní dávka', [...shuffle(d.due.slice(0, 40)), ...d.fresh]));
+  on('#bExam', () => store.exam ? ask('Začít nový test?', 'Rozdělaný test se zahodí a nezapočítá.', 'Začít nový', newExam) : newExam());
+  on('#bPrac', () => open(topics)); on('#bBad', () => start('Opravit chyby', shuffle(wrongQs())));
+  on('#bFav', () => start('Vybrané otázky', store.fav.map(x => byId.get(x))));
+  on('#bFind', () => open(find)); on('#bGl', () => open(glossary)); on('#bPr', () => open(practical));
+  on('#bStat', () => open(stats)); on('#bShare', share); on('#bSet', () => open(settings)); on('#bInst', install);
+}
+
+/* ---------- procvičování ---------- */
+let filt = 'all', order = 'rnd';
+function topics() {
+  const sel = {all:q => true, new:q => !store.st[q.id], bad:q => store.st[q.id] && !store.st[q.id].last};
+  const chip = (g, v, cur, n) => `<button data-${g}="${v}" aria-pressed="${v === cur}">${n}</button>`;
+  const line = (t, name, all) => { const c = count(all), n = all.filter(sel[filt]).length; return `<button class="btn" data-t="${t}" ${n ? '' : 'disabled'}><span><b>${name}</b><small>${otazek(n)} · umíš ${c.ok} z ${all.length}</small><div class="bar"><i style="width:${c.ok / all.length * 100}%"></i><i style="width:${c.bad / all.length * 100}%"></i></div></span></button>`; };
+  screen('Procvičování', `
+    <div class="chips">${chip('f', 'all', filt, 'Všechny')}${chip('f', 'new', filt, 'Neviděné')}${chip('f', 'bad', filt, 'S chybou')}</div>
+    <div class="chips">${chip('o', 'rnd', order, 'Náhodně')}${chip('o', 'seq', order, 'Popořadě')}</div>
+    ${line(0, 'Všechna témata', QS)}${Object.keys(TOPICS).map(t => line(t, TOPICS[t], QS.filter(q => q.t == t))).join('')}`);
+  $$('[data-f]').forEach(b => b.onclick = () => { filt = b.dataset.f; topics(); });
+  $$('[data-o]').forEach(b => b.onclick = () => { order = b.dataset.o; topics(); });
+  $$('[data-t]').forEach(b => b.onclick = () => { const t = +b.dataset.t, qs = QS.filter(q => (!t || q.t === t) && sel[filt](q)); start(t ? TOPICS[t] : 'Všechna témata', order === 'rnd' ? shuffle(qs) : qs); });
+}
+function start(name, qs) { if (!qs.length) return; store.run = {name, ids:qs.map(q => q.id), i:0, ok:0, n:0, bad:[]}; save(); open(run); }
+function run() {
+  const r = store.run; if (!r) return home();
+  const q = byId.get(r.ids[r.i]); let sel = null, done = false;
+  screen(r.name, `<div class="bar" style="margin-top:0"><i style="width:${r.i / r.ids.length * 100}%;background:var(--brand)"></i></div>
+    ${head(q)}${opts(q, null)}<div id="ex" aria-live="polite"></div>
+    <div class="acts"><button id="skip">Přeskočit</button><button id="go" class="primary" disabled>Potvrdit</button></div>
+    <p class="note" id="cnt">${r.n ? `Správně ${r.ok} z ${r.n}` : ''}</p>`, `<span class="muted">${r.i + 1}/${r.ids.length}</span>`);
+  const pick = k => { if (done) return; sel = k; mark(k); $('#go').disabled = false; };
+  const next = () => {
+    lock();
+    if (r.i + 1 < r.ids.length) { store.run = {...r, i:r.i + 1}; save(); run(); } else { store.run = null; save(); swap(() => runEnd(r)); }
+  };
+  const go = () => {
+    if (!free()) return;
+    if (done) return next();
+    if (sel === null) return;
+    done = true; lock();
+    const ok = sel === q.a; r.n++; ok ? r.ok++ : r.bad.push(q.id); record(q, ok);
+    // kdo teď odejde, pokračuje až další otázkou
+    store.run = r.i + 1 < r.ids.length ? {...r, i:r.i + 1} : null; save();
+    $$('.opt').forEach((b, k) => { b.disabled = true; b.classList.remove('sel'); if (k === q.a) b.classList.add('ok'); else if (k === sel) b.classList.add('bad'); });
+    $('#ex').innerHTML = `<div class="card"><div class="verdict ${ok ? 'pass' : 'fail'}">${ok ? '✓ Správně' : `✗ Špatně, správně je ${L(q.a)}`}</div><details class="why" ${!ok || store.set.keep ? 'open' : ''}><summary>Proč?</summary><div>${why(q)}</div></details></div>`;
+    $('#cnt').textContent = `Správně ${r.ok} z ${r.n}`;
+    $('#skip').hidden = true; $('#go').textContent = r.i + 1 < r.ids.length ? 'Další ›' : 'Dokončit';
+    const v = $('.verdict').getBoundingClientRect(), lim = $('.acts').getBoundingClientRect().top;
+    if (v.bottom + 90 > lim) scrollBy({top:v.bottom + 90 - lim, behavior:'smooth'});
+    if (keyMode) $('#go').focus({preventScroll:true});
+  };
+  $$('.opt').forEach((b, k) => b.onclick = () => pick(k));
+  on('#go', go); on('#skip', () => { if (free()) next(); });
+  hot = {pick, go, sel:() => sel};
+}
+function runEnd(r) {
+  const p = r.n ? Math.round(r.ok / r.n * 100) : 0;
+  screen(r.name, `<div class="card"><div class="muted">Hotovo</div><div class="big">${r.ok} z ${r.n}</div><div>${r.n ? `správně, tedy ${p} %` : 'Všechny otázky byly přeskočené.'}</div></div>
+    ${r.bad.length ? btn('again', I.bad, 'Zopakovat chyby', otazek(r.bad.length), 'primary') : ''}${btn('h', I.play, 'Domů', 'Zpět na přehled')}`);
+  on('#again', () => { store.run = {name:'Zopakovat chyby', ids:shuffle(r.bad), i:0, ok:0, n:0, bad:[]}; save(); swap(run); }); on('#h', goHome);
+}
+
+/* ---------- ostrý test ---------- */
+function newExam() {
+  const ids = [].concat(...EXAM.parts.map(p => shuffle(QS.filter(q => p.t.includes(q.t))).slice(0, p.n).map(q => q.id)));
+  store.exam = {ids, ans:ids.map(() => null), i:0, end:Date.now() + EXAM.min * 6e4}; save(); lock(); open(exam);
+}
+function exam() {
+  const x = store.exam; if (!x) return home();
+  if (Date.now() >= x.end) return submit(true);
+  const q = byId.get(x.ids[x.i]), last = x.i === x.ids.length - 1;
+  screen('Ostrý test', `${head(q)}${opts(q, x.ans[x.i])}
+    <div class="acts"><button id="prev" ${x.i ? '' : 'disabled'}>‹ Předchozí</button><button id="go" class="primary">${last ? 'Odevzdat' : 'Další ›'}</button></div>
+    <div class="grid" aria-label="Přehled otázek">${x.ids.map((_, k) => `<button data-g="${k}" aria-label="Otázka ${k + 1}">${k + 1}</button>`).join('')}</div>
+    <button class="b2" id="sub" style="width:100%"></button>`, `<span class="muted">${x.i + 1}/${x.ids.length}</span> &nbsp;<span class="timer" id="tm"></span>`);
+  const paint = () => { $$('[data-g]').forEach((b, k) => b.className = (x.ans[k] !== null ? 'a ' : '') + (k === x.i ? 'c' : '')); $('#sub').textContent = `Odevzdat test (zodpovězeno ${x.ans.filter(a => a !== null).length} z ${x.ids.length})`; };
+  const tick = () => { const s = Math.max(0, Math.ceil((x.end - Date.now()) / 1000)); if (!s) return submit(true); $('#tm').textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')}`; $('#tm').classList.toggle('low', s < 300); };
+  timer = setInterval(tick, 500); tick(); paint();
+  const pick = k => { x.ans[x.i] = k; save(); mark(k); paint(); };
+  const to = i => { if (!free()) return; lock(); x.i = i; save(); exam(); };
+  const end = () => { if (!free()) return; const m = x.ans.filter(a => a === null).length; ask('Odevzdat test?', m ? `Bez odpovědi: ${otazek(m)}. Počítají se jako chyba.` : 'Všechny otázky jsou zodpovězené.', 'Odevzdat', () => submit(false)); };
+  const go = () => last ? end() : to(x.i + 1);
+  $$('.opt').forEach((b, k) => b.onclick = () => pick(k)); $$('[data-g]').forEach((b, k) => b.onclick = () => to(k));
+  on('#prev', () => to(x.i - 1)); on('#go', go); on('#sub', end);
+  hot = {pick, go, sel:() => x.ans[x.i]};
+}
+function submit(late) {
+  const x = store.exam; if (!x) return;
+  clearInterval(timer); if (dlg.open) dlg.close();
+  store.exam = null; save();
+  if (late && x.ans.every(a => a === null)) { toast('Čas testu vypršel bez odpovědí, nezapočítal se.'); return goHome(); }
+  let s = 0;
+  x.ids.forEach((id, k) => { const q = byId.get(id), ok = x.ans[k] === q.a; if (ok) s++; if (x.ans[k] !== null) record(q, ok); });
+  store.exams.push({t:Date.now(), s, n:x.ids.length}); save();
+  swap(() => result(x, s, late));
+}
+function result(x, s, late) {
+  const need = LIC[store.set.lic].pass, ok = s >= need, bad = x.ids.filter((id, k) => x.ans[k] !== byId.get(id).a);
+  screen('Výsledek testu', `<div class="card">${late ? '<div class="fail">Čas vypršel.</div>' : ''}<div class="big ${ok ? 'pass' : 'fail'}">${s} z ${x.ids.length}</div>
+      <div class="verdict ${ok ? 'pass' : 'fail'}">${ok ? '✓ Splněno' : '✗ Nesplněno'}</div>
+      <div class="note">${LIC[store.set.lic].name} oprávnění, potřeba aspoň ${need} správně</div></div>
+    <div class="card">${EXAM.parts.map(p => { const k = x.ids.map((id, i) => i).filter(i => p.t.includes(byId.get(x.ids[i]).t)); return `<div class="stat"><span>${p.name}</span><b>${k.filter(i => x.ans[i] === byId.get(x.ids[i]).a).length} z ${k.length}</b></div>`; }).join('')}</div>
+    ${bad.length ? btn('fixb', I.bad, 'Procvičit chyby z testu', otazek(bad.length), 'primary') : ''}${btn('again', I.exam, 'Nový test', 'Jiných 30 otázek')}
+    <h2>Všechny otázky z testu</h2><div class="card">${x.ids.map((id, k) => row(byId.get(id), x.ans[k])).join('')}</div>`);
+  on('#fixb', () => start('Chyby z testu', shuffle(bad.map(i => byId.get(i))))); on('#again', newExam);
+}
+
+/* ---------- hledání, slovníček, praktická část, výsledky ---------- */
+const hay = new Map();
+let fTerm = '', fTopic = 0, fMax = 40;
+function find() {
+  screen('Hledat v otázkách', `<input type="search" id="s" placeholder="Slovo nebo číslo otázky" aria-label="Hledat" autocomplete="off" value="${esc(fTerm)}">
+    <div class="chips">${[0, 1, 2, 3, 4, 5].map(t => `<button data-t="${t}" aria-pressed="${t === fTopic}">${t ? TOPICS[t] : 'Vše'}</button>`).join('')}</div><p class="note" id="n" role="status"></p><div class="card" id="list"></div><button class="b2" id="more" style="width:100%">Zobrazit další</button>`);
+  const draw = () => {
+    const w = norm(fTerm).split(/\s+/).filter(Boolean);
+    const r = QS.filter(q => { if (fTopic && q.t !== fTopic) return false; if (!w.length) return true; if (w.length === 1 && String(q.id) === w[0]) return true; if (!hay.has(q.id)) hay.set(q.id, norm(q.q + ' ' + q.o.join(' '))); return w.every(x => hay.get(q.id).includes(x)); });
+    if (/^\d+$/.test(fTerm.trim())) r.sort((a, b) => (b.id == fTerm) - (a.id == fTerm));
+    $('#n').textContent = `Nalezeno: ${otazek(r.length)}`; $('#list').innerHTML = r.slice(0, fMax).map(q => row(q)).join('') || 'Nic jsme nenašli. Zkus kratší slovo.'; $('#more').hidden = r.length <= fMax;
+  };
+  $('#s').oninput = e => { fTerm = e.target.value; fMax = 40; draw(); };
+  $$('[data-t]').forEach(b => b.onclick = () => { fTopic = +b.dataset.t; fMax = 40; $$('[data-t]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); });
+  on('#more', () => { fMax += 40; draw(); }); draw();
+}
+function glossary() {
+  screen('Slovníček', '<input type="search" id="s" placeholder="Hledat pojem" aria-label="Hledat pojem" autocomplete="off"><div class="card" id="list"></div>');
+  const g = DATA.glossary.slice().sort((a, b) => a.t.localeCompare(b.t, 'cs'));
+  const draw = () => { const w = norm($('#s').value.trim()); $('#list').innerHTML = g.filter(x => norm(x.t + (w.length > 2 ? ' ' + x.d : '')).includes(w)).map(x => `<details><summary><b>${esc(x.t)}</b></summary><div>${esc(x.d)}</div></details>`).join('') || 'Tenhle pojem tu není.'; };
+  $('#s').oninput = draw; draw();
+}
+function practical() {
+  const p = DATA.practical, groups = [...new Set(p.procedures.map(x => x.group))];
+  screen('Praktická část', `<div class="card"><p>Přehled k zopakování. Se zbraní cvič jen pod dohledem instruktora a u zkoušky se řiď pokyny komisaře.</p></div>
+    <h2>Zásady bezpečnosti</h2><div class="card">${p.rules.map(r => `<details><summary><b>${esc(r.title)}</b></summary><div>${esc(r.text)}</div></details>`).join('')}</div>
+    ${groups.map(g => `<h2>${esc(g)}</h2><div class="card">${p.procedures.filter(x => x.group === g).map(x => `<details><summary><b>${esc(x.title)}</b></summary><div><div class="note">${esc(x.weapon)}</div><ol>${x.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol><div>${esc(x.notes)}</div></div></details>`).join('')}</div>`).join('')}<p class="note">Podklad: ${esc(p.source)}. Neoficiální výklad.</p>`);
+}
+function stats() {
+  const need = LIC[store.set.lic].pass, e = store.exams.slice().reverse();
+  screen('Výsledky', `<h2 style="margin-top:0">Podle témat</h2><div class="card">${Object.keys(TOPICS).map(t => { const qs = QS.filter(q => q.t == t), c = count(qs); let a = 0, b = 0; qs.forEach(q => { const s = store.st[q.id]; if (s) { a += s.c; b += s.w; } }); return `<div class="stat"><span>${TOPICS[t]}<br><span class="note">umíš ${c.ok} z ${qs.length}</span></span><b>${a + b ? Math.round(a / (a + b) * 100) + ' %' : '–'}</b></div>`; }).join('')}<p class="note">Procenta ukazují podíl správných odpovědí ze všech pokusů.</p></div>
+    <h2>Ostré testy</h2><div class="card">${e.length ? `<div class="stat"><span>Splněno</span><b>${e.filter(x => x.s >= need).length} z ${e.length}</b></div>` + e.slice(0, 30).map(x => `<div class="stat"><span>${new Date(x.t).toLocaleString('cs-CZ', {day:'numeric', month:'numeric', year:'numeric', hour:'2-digit', minute:'2-digit'})}</span><b class="${x.s >= need ? 'pass' : 'fail'}">${x.s >= need ? '✓' : '✗'} ${x.s} z ${x.n}</b></div>`).join('') : 'Zatím žádný test. Zkus si první, výsledek se objeví tady.'}</div>`);
+}
+
+/* ---------- nastavení, záloha, sdílení ---------- */
+function settings() {
+  const s = store.set, seg = (k, name, o) => `<h2>${name}</h2><div class="chips">${o.map(([v, n]) => `<button data-s="${k}" data-v="${v}" aria-pressed="${String(s[k]) === String(v)}">${n}</button>`).join('')}</div>`;
+  screen('Nastavení', `${seg('lic', 'Zbrojní oprávnění', [['basic', 'Obecné (26 z 30)'], ['ext', 'Rozšířené (28 z 30)']])}
+    ${seg('size', 'Velikost písma', [[1, 'Normální'], [2, 'Větší'], [3, 'Největší (TV)']])}${seg('theme', 'Vzhled', [['auto', 'Podle zařízení'], ['light', 'Světlý'], ['dark', 'Tmavý']])}
+    ${seg('fresh', 'Nových otázek denně', [[10, '10'], [20, '20'], [40, '40'], [80, '80']])}${seg('keep', 'Vysvětlení u správné odpovědi', [[false, 'Na klepnutí'], [true, 'Vždy']])}
+    <h2>Pokrok</h2><p class="note">Ukládá se jen v tomto zařízení. Zálohou ho přeneseš třeba z telefonu do počítače.</p>
+    ${btn('bk', I.share, 'Uložit zálohu', 'Vytvoří soubor s tvým pokrokem')}${btn('rs', I.inst, 'Načíst zálohu', 'Spojí se s pokrokem v tomto zařízení')}<input type="file" id="file" accept=".json,application/json" hidden>
+    ${btn('del', I.bad, 'Smazat pokrok', 'Statistiky, testy i vybrané otázky')}
+    <h2>O aplikaci</h2><div class="card note"><p>Otázky: soubor testových otázek Ministerstva vnitra ČR, verze 15. 12. 2025 (837 otázek), převzatý z projektu Zbroják 2026. Před zkouškou si na webu ministerstva ověř, že platí stejná verze.</p><p>Vysvětlivky, slovníček a praktická část nejsou oficiální, takže v nich může být chyba. Rozhoduje označená správná odpověď. Jsou z projektu <a href="https://github.com/zbrojak-2026/zbrojak-2026.github.io" target="_blank" rel="noopener">Zbroják 2026</a> (© 2026 Radovan Peroutka, licence MIT), u obrázkových otázek upravené.</p><p>Verze ${VERSION}</p></div>`);
+  $$('[data-s]').forEach(b => b.onclick = () => { const k = b.dataset.s, v = b.dataset.v; s[k] = k === 'keep' ? v === 'true' : k === 'size' || k === 'fresh' ? +v : v; save(); look(s); $$(`[data-s=${k}]`).forEach(x => x.setAttribute('aria-pressed', x === b)); });
+  on('#bk', backup); on('#rs', () => $('#file').click());
+  $('#file').onchange = async e => { const f = e.target.files[0]; e.target.value = ''; if (!f) return; try { const d = JSON.parse(await f.text()); if (d.app !== 'zbrojak') throw 0; merge(fix(d.store)); toast('Záloha je načtená.'); } catch (_) { toast('Tenhle soubor není záloha Zbrojáku.'); } };
+  on('#del', () => ask('Smazat všechen pokrok?', 'Nejde to vrátit. Nastavení zůstane.', 'Smazat', () => { store = fix({set:store.set}); save(); toast('Pokrok je smazaný.'); }));
+}
+function merge(o) {
+  for (const [id, v] of Object.entries(o.st)) { const m = store.st[id]; if (!m || v.c + v.w > m.c + m.w) store.st[id] = v; }
+  const have = new Set(store.exams.map(e => e.t)); store.exams = [...store.exams, ...o.exams.filter(e => !have.has(e.t))].sort((a, b) => a.t - b.t);
+  store.fav = [...new Set([...store.fav, ...o.fav])]; save();
+}
+async function backup() {
+  const text = JSON.stringify({app:'zbrojak', store:{...store, exam:null, run:null}}), name = `zbrojak-zaloha-${today()}.json`;
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], {type:'application/json'})); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1e4); toast('Záloha je ve stažených souborech.');
+}
+async function share() {
+  const text = 'Zbroják: všech 837 otázek na zbrojní oprávnění, zdarma a offline.';
+  if (navigator.share) { try { await navigator.share({title:'Zbroják', text, url:URL_APP}); return; } catch (e) { if (e.name === 'AbortError') return; } }
+  show(`<h2>Sdílet aplikaci</h2><p>${URL_APP}</p><div class="row"><button class="b2" id="cp">Kopírovat odkaz</button><a class="b2" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(text + ' ' + URL_APP)}">WhatsApp</a><button class="b2" data-x>Zavřít</button></div>`);
+  on('#cp', async () => { try { await navigator.clipboard.writeText(URL_APP); dlg.close(); toast('Odkaz je zkopírovaný.'); } catch (e) { dlg.close(); toast('Kopírování nejde, opiš si adresu ručně.'); } });
+}
+async function install() {
+  if (installEvt) { installEvt.prompt(); await installEvt.userChoice; installEvt = null; if (stack.length < 2) home(); }
+  else show('<h2>Instalace na iPhone</h2><ol><li>Otevři tuhle stránku v Safari.</li><li>Klepni na Sdílet.</li><li>Zvol Přidat na plochu.</li></ol><div class="row"><button class="b2" data-x>Rozumím</button></div>');
+}
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if (stack.length === 1 && !dlg.open) home(); });
+
+/* ---------- klávesnice a ovladač televize ---------- */
+addEventListener('pointerdown', () => keyMode = false, true);
+addEventListener('keydown', e => {
+  if (e.ctrlKey || e.altKey || e.metaKey) return;
+  const f = document.activeElement, typing = f.tagName === 'INPUT', k = e.key;
+  if (k.startsWith('Arrow') || k === 'Enter' || k === 'Tab') keyMode = true;
+  if (k.startsWith('Arrow') && !(typing && /Left|Right/.test(k))) { if (move(k.slice(5))) e.preventDefault(); return; }
+  if (typing || dlg.open || !hot) return;
+  const n = '123'.indexOf(k) >= 0 ? '123'.indexOf(k) : 'abc'.indexOf(k.toLowerCase());
+  if (k.length === 1 && n >= 0) { hot.pick(n); return; }
+  if (k === 'Enter') {
+    if (e.repeat) { e.preventDefault(); return; }
+    const isSel = f.classList.contains('opt') && +f.dataset.k === hot.sel();
+    if (isSel || f === app || f === document.body) { e.preventDefault(); hot.go(); }
+  }
+});
+function move(dir) {
+  const root = dlg.open ? dlg : document, vert = dir === 'Up' || dir === 'Down', sg = dir === 'Down' || dir === 'Right' ? 1 : -1;
+  const els = [...root.querySelectorAll('button:not(:disabled),input:not([type=file]),summary,a[href]')].filter(x => x.offsetParent !== null || dlg.contains(x));
+  const cur = els.includes(document.activeElement) ? document.activeElement : null;
+  if (!cur) { const f = els.find(x => app.contains(x) || dlg.contains(x)); if (f) f.focus(); return true; }
+  const a = cur.getBoundingClientRect(); let best = null, bs = 1e9;
+  for (const x of els) {
+    if (x === cur) continue; const b = x.getBoundingClientRect();
+    const gap = vert ? (sg > 0 ? b.top - a.bottom : a.top - b.bottom) : (sg > 0 ? b.left - a.right : a.left - b.right);
+    if (gap < -4) continue;
+    const off = vert ? Math.max(0, b.left - a.right, a.left - b.right) : Math.max(0, b.top - a.bottom, a.top - b.bottom);
+    if (!vert && off > 0) continue;
+    const s = Math.max(0, gap) + off * 3 + (vert ? Math.abs(b.left - a.left) : Math.abs(b.top - a.top)) * .05; if (s < bs) { bs = s; best = x; }
+  }
+  if (vert && (!best || bs > innerHeight * .7)) { const y = scrollY; scrollBy(0, sg * innerHeight * .5); if (scrollY !== y || !best) return true; }
+  if (best) { best.focus({preventScroll:true}); best.scrollIntoView({block:'center'}); return true; }
+  return !vert;
+}
+
+/* ---------- start ---------- */
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => look(store.set));
+let day0 = today();
+document.addEventListener('visibilitychange', () => { if (!document.hidden && stack.length === 1 && day0 !== today()) { day0 = today(); home(); } });
+history.replaceState({d:0}, ''); stack = [home]; look(store.set); save(); home();
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  const had = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (had) stack.length === 1 && !dlg.open ? location.reload() : toast('Je stažená nová verze. Použije se při příštím spuštění.'); });
+  navigator.serviceWorker.register('sw.js', {updateViaCache:'none'}).then(r => document.addEventListener('visibilitychange', () => { if (!document.hidden) r.update().catch(() => {}); })).catch(() => {});
+}
+</script>
+</body>
+</html>
